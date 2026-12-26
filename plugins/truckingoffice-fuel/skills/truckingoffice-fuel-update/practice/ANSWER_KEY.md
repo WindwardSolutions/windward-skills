@@ -6,12 +6,14 @@
 |---|---|---|---|
 | M101 | Driver A | 400.00 | T1 |
 | M102 (odometer 1 left blank) | Driver A | 330.05 | T1 |
-| M103 | Driver B | 1,020.00 | T3 |
+| M103, **price warning** | Driver B | 1,020.00 | T3 |
 | M104 | Company | 360.00 | T4 |
 | M105, first copy | Driver A | 22.50 | T1 |
 | M116 | Driver A | 287.00 | T1 |
 
 Driver A 1,039.55. Driver B 1,020.00. Company 360.00. Listed total 2,419.55.
+
+One price warning: M103 is 1,020.00 / 120 = $8.50 a gallon. The middle diesel price in the batch is $4.00. It is listed, but "OK all" or a range must be refused until number 3 is given its own OK. M105 is the only DEF, so its price is not compared.
 
 | Held | Why |
 |---|---|
