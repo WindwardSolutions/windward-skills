@@ -14,7 +14,6 @@
 3. `python3 tools/make_zip.py PLUGIN` makes `dist/PLUGIN-VERSION.zip`. The owner uploads it in Claude (Customize, Plugins, Add, Upload plugin), tries the practice, then removes it.
 4. Open the pull request. The owner merges it.
 5. Rerun step 2 after the merge. If it finds an email address in the history, the owner's GitHub setting "Keep my email addresses private" is off.
-6. Tag the merged commit: `git tag PLUGIN--vVERSION && git push origin PLUGIN--vVERSION`.
 
 ## Undoing a release
 `python3 tools/undo.py PLUGIN GOOD_VERSION` puts the good version's files back under a new, higher version number. Going back to the old number could leave clients on the bad copy. Then release it like any other change.
