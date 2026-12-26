@@ -85,7 +85,32 @@ class T(unittest.TestCase):
     def test_list_only(s):
         s.rules(mode="list_only"); s.go("propose", "--dir", s.d); s.assertEqual(s.go("approve", "--ok", "1")[0], 2)
     def test_full_mode(s):
-        s.rules(mode="full"); s.ready("all"); s.assertEqual(len(rd(s.o + "/truckingoffice_import.csv")), 6)
+        s.rules(mode="full"); s.ready("1-2,3,4-6"); s.assertEqual(len(rd(s.o + "/truckingoffice_import.csv")), 6)
+    def warned(s):
+        c, o = s.go("propose", "--dir", s.d); s.assertEqual(c, 0, o); return {x["ref"]: x["warning"] for x in rd(s.o + "/proposed.csv") if x["warning"]}
+    def keep(s, *refs): s.table("purchases.csv", lambda d: [x for x in d if x["ref"] in refs]); s.sync()
+    def test_price_warning_in_practice(s):
+        s.assertEqual(s.warned(), {"M103": "CHECK PRICE: $8.50 a gallon. The middle Diesel price in this batch is $4.00"})
+    def test_price_warning_needs_its_own_ok(s):
+        s.rules(mode="full"); s.go("propose", "--dir", s.d)
+        for bad in ("all", "1-6", "3-3", "1,2-4"):
+            s.assertEqual(s.go("approve", "--ok", bad)[0], 2, bad); s.assertFalse(os.path.exists(s.o + "/truckingoffice_import.csv"))
+        s.assertEqual(s.go("approve", "--ok", "1-6, 3")[0], 0)
+    def test_all_still_works_without_warnings(s):
+        s.rules(mode="full"); s.buy("M103", amount="480.00"); s.ready("all")
+    def test_price_too_low(s): s.buy("M101", amount="200.00"); s.assertIn("M101", s.warned())
+    def test_price_near_is_quiet(s): s.buy("M101", amount="515.00"); s.assertNotIn("M101", s.warned())
+    def test_price_two_purchases(s):
+        s.keep("M101", "M103"); w = s.warned(); s.assertEqual(set(w), {"M101", "M103"}); s.assertIn("only other Diesel price in this batch is $4.00", w["M103"])
+        s.assertIn("is $8.50", w["M101"])
+    def test_price_three_purchases(s): s.keep("M101", "M103", "M104"); s.assertEqual(set(s.warned()), {"M103"})
+    def test_price_one_purchase(s):
+        s.keep("M103"); s.assertEqual(s.warned(), {}); s.assertIn("Price not compared, no other Diesel", rd(s.o + "/proposed.csv")[0]["notes"])
+    def test_def_not_compared_with_diesel(s):
+        s.table("purchases.csv", lambda d: [dict(x, amount="45.00") if x["ref"] == "M105" else x for x in d]); s.sync()
+        s.assertNotIn("M105", s.warned()); s.assertIn("no other DEF", [x for x in rd(s.o + "/proposed.csv") if x["ref"] == "M105"][0]["notes"])
+    def test_repeats_do_not_move_the_middle(s):
+        s.table("purchases.csv", lambda d: [x for x in d if x["ref"] in ("M101", "M103", "M104")] + [d[2]] * 4); s.sync(); s.assertEqual(set(s.warned()), {"M103"})
     def test_changed_after_list(s):
         s.go("propose", "--dir", s.d); s.buy("M101", amount="401.00"); s.assertEqual(s.go("approve", "--ok", "1")[0], 2)
     def test_copy_mistakes(s):
