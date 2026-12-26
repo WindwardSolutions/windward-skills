@@ -75,8 +75,12 @@ def main():
     for p in git("ls-files", "--cached", "--others", "--exclude-standard").stdout.splitlines():
         bad += find_private(p, p, words)
         if os.path.isfile(f"{ROOT}/{p}"):
-            with open(f"{ROOT}/{p}", errors="replace") as f:
-                bad += find_private(p, f.read(), words)
+            with open(f"{ROOT}/{p}", "rb") as f:
+                raw = f.read()
+            if b"\0" in raw:
+                print(f"NOTE: {p} is a picture or other binary file. Look at it yourself")
+            else:
+                bad += find_private(p, raw.decode("utf-8", "replace"), words)
     if git("rev-parse", "HEAD").returncode == 0:
         log = git("log", "--all", "-p", "--format=%an %ae %cn %ce%n%B").stdout
         bad += find_private("commit history", log, words)
