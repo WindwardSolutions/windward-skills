@@ -1,6 +1,8 @@
+<img src="assets/windward-solutions-logo.png" alt="Windward Solutions. Navigate What's Next." width="300">
+
 # Windward Skills
 
-Ready-made Claude skills from Windward. Add the library once, install what you need, and updates arrive on their own.
+Ready-made Claude skills from Windward Solutions. Add the library once, install what you need, and updates arrive on their own.
 
 ## Add it to Claude
 
@@ -28,4 +30,4 @@ Your chats, files and wrap-up files stay where they are.
 
 Each skill has a CHANGELOG with what changed in each version. The practice files are made up. No customer information belongs in this library.
 
-Copyright Windward. Provided for Windward customers.
+Copyright Windward Solutions. Provided for Windward Solutions customers.

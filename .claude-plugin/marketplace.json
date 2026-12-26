@@ -1,8 +1,8 @@
 {
   "name": "windward-skills",
-  "description": "Ready-made Claude skills from Windward for small businesses.",
+  "description": "Ready-made Claude skills from Windward Solutions. Navigate What's Next.",
   "owner": {
-    "name": "Windward"
+    "name": "Windward Solutions"
   },
   "plugins": [
     {

@@ -1,7 +1,7 @@
 {
   "name": "wrap-up",
-  "displayName": "Wrap Up and Organize",
-  "version": "3.0.0",
+  "displayName": "Windward Wrap Up and Organize",
+  "version": "3.1.0",
   "description": "Keep Claude chats small: save your place in one file, split a giant chat by job, and make a list of what each file holds. Written for trucking offices. Beta.",
-  "author": { "name": "Windward" }
+  "author": { "name": "Windward Solutions" }
 }

@@ -66,7 +66,7 @@ Modes: `list_only` shows the list and makes no import file. `small` allows up to
 ## Step 2. List, then stop
 `python3 scripts/fuel_check.py propose --dir BATCH --out BATCH/out`
 
-Show:
+Start the list with this title: **Windward Solutions · Fuel check**. Never put that name in any batch file, least of all the import file. Then show:
 1. How many purchases came in, how many are listed and how many are held, with the total to charge each driver. Name any trucks Samsara gave nothing for.
    **Then, before the table, every price warning in full:** number, reference, driver, gallons, amount and price per gallon beside the batch's middle price. Ask them to check the receipt. A wrong price comes straight out of a driver's pay.
 2. Every listed purchase, numbered: reference, date, truck, driver, trip, gallons, price per gallon, amount, and each change from what the import makes to what it should be. Include the notes.
