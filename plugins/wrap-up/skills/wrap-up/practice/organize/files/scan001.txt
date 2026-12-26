@@ -1,0 +1,4 @@
+RATE CONFIRMATION (made up)
+Broker: Bluebird Freight    Load: 50217
+Pickup: Tulsa OK 12/14/2026
+Delivery: Memphis TN 12/17/2026

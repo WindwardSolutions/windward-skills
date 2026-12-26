@@ -1,0 +1,19 @@
+{
+  "name": "windward-skills",
+  "description": "Ready-made Claude skills from Windward for small businesses.",
+  "owner": {
+    "name": "Windward"
+  },
+  "plugins": [
+    {
+      "name": "truckingoffice-fuel",
+      "source": "./plugins/truckingoffice-fuel",
+      "description": "Check a batch of new fuel purchases before it goes into TruckingOffice. Beta."
+    },
+    {
+      "name": "wrap-up",
+      "source": "./plugins/wrap-up",
+      "description": "Save your place in a long chat, split a giant chat by job, and organize files. Written for trucking offices. Beta."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+CHANGE LIST 2026-12-26
+1. F-301 fuel entered in TruckingOffice. Before: not there. After: $402.18, truck 108, trip 6701, Deduct from Driver Pay. Why: Marla asked. Seen afterward: yes.
+2. Dale's settlement made in TruckingOffice. Before: not there. After: net $3,364.32. Why: matched Marla's paper. Seen afterward: yes.
+3. Trip 6690 miles in TruckingOffice. Before: 1,210. After: 1,120. Why: Marla said they were wrong. Seen afterward: yes.
+Not known: F-302, $377.45, truck 112, trip 6704. Save gave an error page. Seen afterward: no.

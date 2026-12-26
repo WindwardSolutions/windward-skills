@@ -1,0 +1,7 @@
+{
+  "name": "truckingoffice-fuel",
+  "displayName": "TruckingOffice Fuel Update",
+  "version": "2.0.0",
+  "description": "Check a batch of new fuel purchases, approve them by number, and make the file for TruckingOffice's own fuel import. Beta.",
+  "author": { "name": "Windward" }
+}

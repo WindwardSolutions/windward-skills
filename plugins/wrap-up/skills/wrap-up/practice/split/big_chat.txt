@@ -1,0 +1,17 @@
+MADE-UP PRACTICE CHAT. Every name, number and company here is invented.
+
+PERSON: Marla here. Fuel first. Put F-301 and F-302 into TruckingOffice.
+CLAUDE: F-301 is entered: $402.18, truck 108, trip 6701, Deduct from Driver Pay. I opened it again and it's correct.
+CLAUDE: F-302: $377.45, truck 112, trip 6704. I clicked Save and got an error page. I don't know if it saved.
+PERSON: OK leave that. New thing, 1099s. Which contractors are missing an address?
+CLAUDE: Two: Ray Stoddard and Tess Holloway. I haven't changed anything.
+PERSON: I'll ask them. Don't let me forget.
+PERSON: Now payroll. Dale's settlement: take the $25 shop fee off before the 10% dispatch fee, not after.
+CLAUDE: Dale's settlement: gross $4,210.00, less $25.00 is $4,185.00, less 10% ($418.50) is $3,766.50, less fuel F-301 $402.18 is $3,364.32. Not entered yet.
+PERSON: Yes that matches my paper. Go ahead and make it.
+CLAUDE: Dale's settlement is made in TruckingOffice, net $3,364.32. I opened it again and it's correct.
+PERSON: Ray's next. Gross is $3,985.00. Same steps.
+CLAUDE: Ray has fuel F-302 on it, and we don't know yet if that saved. I'd wait on Ray until we do.
+PERSON: Good catch. Oh, and the trip 6690 miles were wrong. Change it from 1,210 to 1,120.
+CLAUDE: Trip 6690 in TruckingOffice is changed from 1,210 to 1,120 miles. I opened it again and it's correct. That's the only trip fix you asked for.
+PERSON: Right, trips are done. This is one giant chat. Split it up.

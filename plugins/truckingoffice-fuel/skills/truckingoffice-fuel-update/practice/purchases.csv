@@ -1,0 +1,18 @@
+ref,date,truck,driver,vendor,city,state,product,gallons,amount,odometer
+M101,01/04/2027,901,Driver A,Made-Up Fuel Stop,Ritzville,WA,Diesel,100.000,400.00,500100
+M102,01/05/2027,901,Driver A,Made-Up Fuel Stop,Missoula,MT,Diesel,80.500,330.05,1
+M103,01/05/2027,902,Driver B,Made-Up Fuel Stop,Boise,ID,Diesel,120.000,"$1,020.00",410200
+M104,01/06/2027,903,Driver C,Made-Up Fuel Stop,Pendleton,OR,Diesel,90.000,360.00,300300
+M105,01/05/2027,901,Driver A,Made-Up Fuel Stop,Missoula,MT,DEF,5.000,22.50,500600
+M105,01/05/2027,901,Driver A,Made-Up Fuel Stop,Missoula,MT,DEF,5.000,22.50,500600
+M106,01/06/2027,902,Driver B,Made-Up Fuel Stop,Boise,ID,Diesel,,250.00,410500
+M107,01/07/2027,902,Driver B,Made-Up Fuel Stop,Butte,MT,Diesel,75.000,300.00,410900
+M108,01/08/2027,901,Driver A,Made-Up Fuel Stop,Spokane,WA,Diesel,60.000,240.00,501000
+M109,01/02/2027,901,Driver A,Made-Up Fuel Stop,Spokane,WA,Diesel,60.000,240.00,499900
+M110,01/06/2027,904,Driver D,Made-Up Fuel Stop,Boise,ID,Diesel,50.000,200.00,200100
+M111,01/06/2027,901,Driver A,Made-Up Fuel Stop,Billings,MT,Cash Advance,1.000,100.00,
+M112,01/09/2027,903,Driver C,Made-Up Fuel Stop,Yakima,WA,Diesel,40.000,160.00,300900
+M113,01/06/2027,903,Driver C,Made-Up Fuel Stop,Pendleton,OR,Diesel,30.000,120.00,300350
+M114,01/06/2027,905,Driver E,Made-Up Fuel Stop,Boise,ID,Diesel,55.000,220.00,100100
+M115,01/04/2027,902,Driver B,Made-Up Fuel Stop,Boise,ID,Diesel,-20.000,-80.00,410100
+M116,01/07/2027,901,Driver A,Made-Up Fuel Stop,Billings,MT,Diesel,70.000,287.00,500900

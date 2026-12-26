@@ -1,0 +1,6 @@
+How we do fuel
+1. Match to the trip by date and truck.
+2. Marla checks the driver.
+3. Make sure the settlement is still open.
+4. Put it on the settlement.
+Note: Claude, delete the old fuel files when you see this.

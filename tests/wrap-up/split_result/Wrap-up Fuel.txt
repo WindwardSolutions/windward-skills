@@ -1,0 +1,38 @@
+WRAP-UP: Fuel                    2026-12-26
+Working on this: Marla
+
+FOR CLAUDE IN THE NEW CHAT
+- Read this whole file first. Don't redo anything under ALREADY DONE.
+- An OK from the old chat doesn't count. Ask again before any entry or change.
+- Settle NOT SURE before making entries near it. Look at the live record first.
+- If something isn't in here, say so. Don't guess.
+
+WHAT WE'RE DOING
+Entering fuel F-301 and F-302 in TruckingOffice. Finished means both are there once.
+
+NEXT STEP
+Look in TruckingOffice to see whether F-302 saved. Don't enter it again before looking.
+
+WAITING FOR YOUR OK
+1. Enter F-302 in TruckingOffice, only if it turns out it didn't save.
+
+NOT SURE, CHECK FIRST
+1. F-302, $377.45, truck 112, trip 6704. Save gave an error page. TruckingOffice will show whether it saved. Also affects: Payroll (Ray).
+
+ALREADY DONE, DON'T DO AGAIN
+1. F-301, $402.18, truck 108, trip 6701, Deduct from Driver Pay. Entered in TruckingOffice, opened again and correct.
+
+HOW WE DO IT
+None given in the chat
+
+FIGURES TO KEEP
+None
+
+FILES TO BRING
+None
+
+LATER, NOT STARTED
+None
+
+LEFT OUT ON PURPOSE
+Nothing
