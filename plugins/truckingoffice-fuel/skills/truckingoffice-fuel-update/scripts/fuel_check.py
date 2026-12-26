@@ -12,7 +12,7 @@ IN holds rules.json, purchases.csv, trucks.csv, trips.csv and already_in_truckin
   confirmed.csv (optional): purchases where a person confirmed the truck although the location check held them
 Exit code 0 = go on, 2 = stop and show the person.
 """
-import argparse, collections, csv, datetime as dt, hashlib, json, os, re, sys
+import argparse, collections, csv, datetime as dt, hashlib, json, os, re, statistics, sys
 from decimal import Decimal
 
 NEED = {"purchases.csv": "ref date truck driver vendor city state product gallons amount odometer",
@@ -26,6 +26,7 @@ SEEN = "ref date truck state gallons amount settlement deduct_amount trip"
 IMPORT = ["date", "amount", "description", "truck_number", "gallons", "odometer", "state"]
 DEDUCT, NO = "Deduct from Driver Pay", "No"
 STATES = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC AB BC MB NB NL NS ON PE QC SK".split())
+PRICE_GAP = Decimal("0.30")  # our starting number: how far from the batch's middle price gets a warning
 LONG = re.compile(r"\d(?:[ -]?\d){11,}")
 
 class Stop(Exception):
@@ -164,6 +165,11 @@ def propose(folder, out):
             raise Stop("confirmed.csv needs a reference, truck and name on every row, once per purchase")
         sure[same(c["ref"])] = c
     products = {same(p) for p in rules["fuel_products"]}
+    # each product's prices in this batch, one per reference, held purchases included: more prices make a better comparison
+    prices = collections.defaultdict(dict)
+    for p in buy:
+        g, a = num(p["gallons"], 3), num(p["amount"], 2)
+        if g and a: prices[same(p["product"])][same(p["ref"])] = a / g
     byref = collections.defaultdict(list)
     for p in buy:
         byref[same(p["ref"])].append(p)
@@ -199,6 +205,12 @@ def propose(folder, out):
         if len(t) != 1: return "Truck is blank, unknown or listed twice", None
         payer = same(t[0]["fuel_paid_by"])
         if payer not in ("driver", "company"): return "Not known who pays for this truck's fuel", None
+        each, seen_prices = a / g, list(prices[same(p["product"])].values())
+        middle, warning = statistics.median(seen_prices), ""
+        if abs(each - middle) > middle * PRICE_GAP:
+            warning = "CHECK PRICE: $%.2f a gallon. " % each + (
+                "The only other %s price in this batch is $%.2f" % (p["product"], 2 * middle - each) if len(seen_prices) == 2
+                else "The middle %s price in this batch is $%.2f" % (p["product"], middle))
         notes, spot = [], (same(p["city"]), p["state"].upper())
         mine = {x[1:] for x in where[d] if x[0] == p["truck"]}
         others = sorted({x[0] for x in where[d] if x[0] != p["truck"] and x[1:] == spot})
@@ -228,6 +240,7 @@ def propose(folder, out):
         if payer == "driver" and not trip["driver"]: return "Trip has no driver to charge", None
         if later: return later, None
         if end is None: notes.append("Trip has no end date yet")
+        if len(seen_prices) == 1: notes.append("Price not compared, no other %s in this batch" % p["product"])
         odo = num(p["odometer"], 1)
         if odo is None or odo <= 1:
             odo = ""; notes.append("No usable odometer, left blank")
@@ -236,7 +249,7 @@ def propose(folder, out):
                           gallons=str(g), amount="%.2f" % a, odometer=str(odo), description=("%s ref %s" % (vendor, ref)).strip(),
                           trip=trip["trip"], paid_by=payer, company_amount="0.00" if payer == "driver" else "%.2f" % a,
                           settlement=DEDUCT if payer == "driver" else NO, deduct_amount="%.2f" % a if payer == "driver" else "",
-                          notes="; ".join(notes))
+                          price_per_gallon="%.2f" % each, warning=warning, notes="; ".join(notes))
     for n, p in enumerate(buy, 1):
         why, e = check(p)
         if why: held.append(dict(row=n, ref=mask(p["ref"]), date=mask(p["date"]), truck=mask(p["truck"]), amount=mask(p["amount"]), reason=mask(why)))
@@ -246,12 +259,13 @@ def propose(folder, out):
     readable = [x for x in (num(h["amount"], 2) for h in held) if x is not None]
     s = dict(purchases_in_file=len(buy), listed=len(listed), held=len(held), listed_total="%.2f" % sum(tot.values(), Decimal(0)),
              held_total_readable="%.2f" % sum(readable, Decimal(0)), held_amounts_not_readable=len(held) - len(readable),
-             charge_to={k: "%.2f" % v for k, v in sorted(tot.items())}, location_source=rules["location_source"], trucks_without_samsara_stops=blind, mode=rules["mode"])
+             charge_to={k: "%.2f" % v for k, v in sorted(tot.items())}, location_source=rules["location_source"], trucks_without_samsara_stops=blind,
+             price_warnings=[e["number"] for e in listed if e["warning"]], mode=rules["mode"])
     os.makedirs(out, exist_ok=True)
     for f in os.listdir(out):  # nothing from an earlier batch may be mistaken for this one
         if f in ("approved.json", "truckingoffice_import.csv", "edits_needed.csv", "record.csv"): raise Stop("OUT already holds an approved batch. Use a new folder")
     save(os.path.join(out, "proposal.json"), dict(folder=os.path.abspath(folder), files=digest(folder), rules=rules, entries=listed, held=held, summary=s))
-    cols = "number ref date truck driver gallons state trip amount".split()
+    cols = "number warning ref date truck driver gallons price_per_gallon state trip amount".split()
     view = [dict(e, **{"company expense: import makes": e["amount"], "company expense: change to": e["company_amount"],
                        "settlement: import makes": NO, "settlement: change to": e["settlement"], "driver deduction: change to": e["deduct_amount"]}) for e in listed]
     write(os.path.join(out, "proposed.csv"), cols + ["company expense: import makes", "company expense: change to", "settlement: import makes",
@@ -280,6 +294,9 @@ def approve(out, ok):
     if digest(p["folder"]) != p["files"]: raise Stop("A file changed after the list was made. Make the list again")
     if not p["entries"]: raise Stop("Nothing is on the list to approve")
     want, r = pick(ok, len(p["entries"])), p["rules"]
+    alone = {int(x) for x in ok.split(",") if x.strip().isdigit()}
+    skipped = [str(x["number"]) for x in p["entries"] if x["warning"] and x["number"] in want and x["number"] not in alone]
+    if skipped: raise Stop("Number %s has a price warning. Each one needs its own OK by number, not all or a range" % ", ".join(skipped))
     if r["mode"] == "list_only": raise Stop("This run only lists. Nothing may be entered yet")
     if r["mode"] == "small" and len(want) > r["small_limit"]: raise Stop("The first entries are limited to %d purchases" % r["small_limit"])
     e = [x for x in p["entries"] if x["number"] in want]
