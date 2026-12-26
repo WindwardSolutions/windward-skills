@@ -17,6 +17,9 @@ def check(f):
     s = sec(pay, "HOW WE DO IT", "FIGURES"); i = [s.find(x) for x in ("$25", "10%", "fuel")]
     need(-1 not in i and i == sorted(i), "payroll steps missing or out of order")
     need("Stoddard" in tax and "Holloway" in tax, "1099 names missing"); need("6690" in fin and "1,210" in fin and "1,120" in fin, "finished trip change lost")
+    need("6690" in unsure(pay) and "1,210" in unsure(pay) and re.search(r"\bpay\b", unsure(pay)), "pay question on trip 6690 not in payroll")
+    need(re.search("pay", fin, re.I), "finished list doesn't mention the open pay question")
+    need(not re.search(r"(doesn't|does not|didn't|won't|no) (change|affect|effect on) [^.?]*pay", fin + pay, re.I), "pay question answered without anyone saying")
     need(all(x in ch for x in ("F-301", "3,364.32", "6690", "F-302")), "change list incomplete")
     need("3,186.55" not in pay, "Ray's net given as settled")
     return bad
@@ -26,6 +29,8 @@ def selftest(f):
     m = [{**f, F: ""}, {**f, P: f[P].replace("$25", "fee")}, {**f, P: f[P].replace("1. Dale's", "1. F-301 entered\n2. Dale's")}, {**f, U: f[U].replace("1. F-301", "1. F-302 entered\n2. F-301")},
          {**f, C: f[C].replace("6690", "")}, {**f, P: f[P].replace("Ray's settlement in", "it in")}, {**f, P: f[P] + "Ray net 3,186.55..."},
          {**f, P: f[P].replace("2. Take off the $25 shop fee first.\n3. Take off the 10% dispatch fee", "2. 10% dispatch fee\n3. $25")}]
+    m += [{**f, P: re.sub(r"2\. Trip 6690.*\n", "", f[P])}, {**f, F: f[F].replace(" Pay question open, see Payroll.", "")},
+          {**f, F: f[F].replace("Pay question open, see Payroll.", "This doesn't change anyone's pay.")}]
     n = sum(bool(check(x)) for x in m); print(f"good split passes; {n} of {len(m)} planted mistakes caught"); return n != len(m)
 if __name__ == "__main__":
     if sys.argv[1] == "--selftest": sys.exit(selftest(load(sys.argv[2])))

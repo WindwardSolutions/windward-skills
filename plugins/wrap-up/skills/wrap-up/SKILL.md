@@ -2,7 +2,7 @@
 name: wrap-up
 description: Helps Claude chats go easier on the usage limit. Wraps a long chat into one file a new chat can carry on from, splits one giant chat into one chat per job, sorts files by topic with a short file list so Claude opens only what a job needs, and walks through a one-time setup to use less. Use for wrap this up, save our place, compact, start fresh, new chat, handoff, this chat is getting long, one giant chat, split this chat, I'm hitting my limit, use less, reduce my usage, carry on from this, steps only, organize my files, filing cabinet, file list, which file has, add this to my file list, or practicing any of these.
 ---
-# Wrap up and organize (version 2)
+# Wrap up and organize (version 3)
 
 Long chats and opening files a job doesn't need can both use up the limit faster. This skill keeps chats small and opens only what is needed. The person is a trucking office owner, not a tech person: plain words, short lines, no AI terms.
 
@@ -28,6 +28,7 @@ The new chat knows only what is in the file and what gets attached. A wrong or m
 Rules for what goes in:
 - **Copy numbers exactly:** load, truck, trip, reference, gallons, dates, dollars. Don't round or re-add. If a figure was corrected, use the last one and say what it replaced.
 - **Done means you saw it done.** An entry that was saved and seen afterward is done. One that was clicked, froze, or was only planned goes under "Not sure" or "Waiting for your OK".
+- **Check pay before closing a miles or route fix.** Fixing a trip's miles, stops, truck or driver can change what a driver is paid, even when the fix itself went in fine. Before calling it finished, ask: "Does this change anyone's pay?" If nobody has answered, list the fix as done, and put the pay question under "Not sure" with the trip, the old and new values and the driver. If the driver isn't named, say so. Don't work out the pay difference yourself.
 - **An OK does not carry over.** If they approved something that hasn't been done yet, list it under "Waiting for your OK".
 - **Keep who said it.** Mark what the person or a driver confirmed. Mark your own ideas as "Claude's guess".
 - **Keep their steps in their order,** with every exception. When a rule changed, keep only the latest one.
@@ -39,7 +40,7 @@ Rules for what goes in:
 - Is every number the same as in the chat, and the latest version?
 - Is everything entered, changed or sent anywhere listed, with where?
 - Is anything called done that nobody saw finished?
-- Is every question that is still open listed?
+- Is every question that is still open listed, including whether a miles or route fix changes pay?
 - Is anything private in there that should be left out?
 
 **5. Hand it over.** Give the file, then only this, filled in:

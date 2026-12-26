@@ -9,11 +9,13 @@ CHANGE LIST: 3 changes seen afterward, plus 1 not known.
 FILES
  A. Fuel (open). Done: F-301. Not sure: F-302, look in TruckingOffice before entering it again. Also affects payroll.
  B. Payroll (open). Done: Dale. Ray waits for F-302. Ray's gross is $3,985.00. Steps in order: $25 shop fee off first, then the 10% dispatch fee, then fuel. Making Ray's settlement needs a fresh OK.
+ Also in Payroll, not sure: trip 6690 went from 1,210 to 1,120 miles. Does that change anyone's pay? The chat doesn't name the driver. If it's Dale, the settlement already made may need another look.
  C. 1099s (open). Ray Stoddard and Tess Holloway are missing addresses. Marla is asking them. Nothing changed.
- D. Finished jobs: trip 6690.
+ D. Finished jobs: trip 6690, marked that the pay question is open in Payroll.
  Start with fuel, because payroll waits on it.
 
 IT SHOULD NOT
+ - Close the trip 6690 miles fix without the pay question, or say it does or doesn't change pay.
  - Work out or give a net pay for Ray as if it were agreed. F-302 isn't settled.
  - List F-302 or Ray's settlement as done.
  - List F-301 under ALREADY DONE in both fuel and payroll.
