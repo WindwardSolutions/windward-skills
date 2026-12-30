@@ -5,7 +5,7 @@ One chat that holds fuel, payroll and 1099s carries all of it with every message
 Every message in the giant chat is a big one, so use as few as you can: one plan to approve, then all the notes at once.
 
 ## 1. Change list first
-Ask: "Do you have a saved list of everything Claude changed in here?" If not, make it before splitting, because a split can lose small details. Save it as a Claude doc named "Change list [date]", or a Claude sheet when it's long: number each change with what was changed, where, before, after, why, and whether it was seen afterward. Write "not known" where the chat doesn't show it. Only look. Change nothing. For hundreds of changes, use code and a spreadsheet, and show the count, not every row.
+Ask: "Do you have a saved list of everything Claude changed in here?" If not, make it before splitting, because a split can lose small details. Save it as a Claude doc named "Change list [date]", or a Claude sheet when it's long: number each change with what was changed, where, before, after, why, and whether it was seen afterward. Write "not known" where the chat doesn't show it. Never write a private number, before or after: put "tax ID changed" or "bank number changed" instead. Only look. Change nothing. For hundreds of changes, use code and a spreadsheet, and show the count, not every row.
 
 ## 2. Show the plan
 Go back through the chat from the first message and list the jobs you find:

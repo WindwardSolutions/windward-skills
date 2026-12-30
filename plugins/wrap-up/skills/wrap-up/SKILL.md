@@ -1,6 +1,6 @@
 ---
 name: wrap-up
-description: Keeps Claude chats small so they use less of the limit. Saves a long chat as short notes in Claude, so a new chat can pick up the job with no files to download or attach. Splits one giant chat into one per job, sorts files with a short file list, and walks through a one-time setup to use less. Use for wrap this up, save our place, compact, start fresh, handoff, this chat is getting long, pick up a job by name (pick up payroll), where did we leave off, carry on from this, split this chat, one giant chat, I'm hitting my limit, use less, steps only, organize my files, file list, which file has, add this to my file list, or practicing any of these.
+description: Keeps Claude chats small so they use less of the limit. Saves a long chat as short notes in Claude, so a new chat can pick up the job. Splits one giant chat into one per job, sorts files with a short file list, and walks through a one-time setup to use less. Use for wrap this up, save our place, compact, start fresh, handoff, this chat is getting long, pick up a job by name (pick up payroll), where did we leave off, carry on from this, split this chat, one giant chat, I'm hitting my limit, use less, steps only, organize my files, file list, which file has, add this to my file list, or practicing any of these.
 ---
 # Wrap up and organize (version 4)
 
@@ -30,10 +30,12 @@ The new chat starts with only what is in the notes. A wrong or missing line can 
 **One set of notes per job, person and period.** Before writing, look through their Claude docs for notes with that name.
 - **None there:** make them.
 - **Same job, same person, same period:** read them, then update that same doc. Use a period only when the job comes around again, such as "Payroll notes, December."
-- **A different or unclear person or period, or anything in them that disagrees with this chat:** don't change them yet. Show both in one line each and ask: "Is this the same job, or a separate one?" If it's separate, put the person or period in the new name. If the login is shared and nobody has said who this is, ask that too.
-- **The saved notes know things this chat doesn't:** another chat updated them. Add to them. Don't replace them.
+- **A different or unclear person or period, or a conflict this chat can't explain,** such as another amount for the same entry: don't change them yet. Show both in one line each and ask: "Is this the same job, or a separate one?" If it's separate, put the person or period in the new name. If the login is shared and nobody has said who this is, ask that too.
+- **The saved notes know things this chat doesn't:** another chat updated them. Add to them. Don't replace them. If their NEXT STEP is newer than this chat, keep it.
 
-When you update, **never drop or change a line under ALREADY DONE.** A missing line can mean an entry made twice. If one looks wrong, leave it and put the question under NOT SURE. Keep any wording the person changed. Keep every open item unless this chat settled it, and then move it to where it belongs. Count the ALREADY DONE lines before and after: the number never goes down.
+Normal progress isn't a conflict, such as an open item that this chat finished. Update it without asking.
+
+When you update, **never drop or change a line under ALREADY DONE.** A missing line can mean an entry made twice. If one looks wrong, leave it and put the question under NOT SURE. Keep any wording the person changed. Keep every open item unless this chat settled it, and then move it to where it belongs. Count the ALREADY DONE lines before and after: the number never goes down. The one exception is a private number already sitting in a line: take out only the number, put what kind it was, and tell them.
 
 **Save what the next chat can't reach.** A file made or attached in this chat can't be opened from another one. For each one the job still needs, look at what's in it first, not only its name:
 - **It has private numbers** (tax ID, Social Security, card, bank or account numbers, passwords): never copy those into a sheet or the notes. Save a sheet with only the other columns the job needs, open it and check that the private ones are gone, and say so. If the job can't be done without them, leave the file where it is and write where it is.
