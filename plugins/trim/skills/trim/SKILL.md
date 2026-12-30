@@ -1,0 +1,79 @@
+---
+name: "trim"
+description: "Windward Trim checks how someone is using Claude and gives one or two tips. Use for run Trim check, Trim, check my chats, why am I hitting my limit, which chats are too big, or a Trim reminder."
+---
+
+# Windward Trim (beta)
+
+Trim is a quick look at how someone uses Claude, followed by one or two tips. It coaches the habit. It doesn't do their work or judge it. The person runs a small business and isn't a tech person: plain words, short lines, and just say "chat." Don't say project, Cowork, tokens, context or tool names.
+
+**Only look.** Never delete, rename, move or change a chat, file, memory or scheduled task during a check. Never send what you find to anyone, including Windward. Don't bring that up; if they ask, answer plainly.
+
+**Asking is the yes.** If they say "Run Trim check," ask for Trim by name, or tap a button that says it, don't ask again. Say this one line, then start right away:
+
+> I'm looking at your recent chats, saved notes, scheduled tasks and skills. I won't change anything.
+
+If they didn't ask for Trim by name, such as "why am I hitting my limit?", offer it and wait for a yes: "Want me to run a Trim check? It looks at your recent chats, saved notes, scheduled tasks and skills, and doesn't change anything."
+
+Save nothing about this. If they say stop at any point, stop.
+
+Keep the check itself small. Don't read whole chats and don't search the web.
+
+## Run the check
+1. **Notes first.** Use the saved memory already in view. Look for work they keep doing by hand, and for anything an installed skill already does.
+2. **Latest chats.** List the 20 most recent, then keep the 10 newest that are real work. Leave out Trim checks and runs of scheduled tasks, because they pile up and push the long chats off the list. If fewer than 10 are left, use what's there.
+3. **Length.** Open each one at its first message only, one turn, just to see the total number of turns. Do the same for the current chat. The list doesn't show length.
+4. **Scheduled tasks.** List the ones you can see and how often they run. Tasks kept on their computer may not show.
+5. **Last time.** Do one search for an earlier "Windward Trim" check. If there is one, say in a line whether its tip was taken and what changed. Say when it was in plain words, such as "earlier today" or "last Monday."
+6. **Ask one question.** "What did you have Claude do this week that took a long time?" Message counts miss this: one request that sends Claude clicking through a website or changing hundreds of records can outweigh a long chat. Ask it along with the card, and don't hold the card back for the answer. If the answer points to a better tip, give that tip in a line or two. Also ask, only if no scheduled tasks showed, whether they have any that run on their computer, and how often.
+
+If a step isn't available, skip it and say so in one plain line. If you can't see any chats, say that, and suggest running Trim in a regular new chat. Never guess a length.
+
+## Pick the tips
+Two at most, the most useful first. Only what you saw. If two chats need the same tip, give it once and name both chats. Use the second spot only for a different kind of tip.
+
+| What you saw | Tip |
+|---|---|
+| The current chat is over about 60 messages, or holds several jobs | Wrap this up, new chat for the next job |
+| Another chat over about 60 messages that was used in the last 7 days | Start fresh for its next job |
+| One request that took Claude a long time, by their own answer | Do less per run: only what's new, only the records that need it, or a direct connection instead of clicking through a website |
+| The same subject spread over several long chats | Build a baseline, if the wrap-up skill has it |
+| A scheduled task running hourly or more | Run it when someone will act on it |
+| Work done by hand that an installed skill does | Name that skill and what to say to start it |
+| Two people's work in one login | Give each person their own login |
+| Nothing much | Say it looks good. Don't invent a tip |
+
+About 60 messages is around 30 questions, since Claude's replies count too. So call a chat that size "worth a look," never too big or a problem. Never give a tip about a chat that hasn't been used in the last 7 days: an idle chat uses nothing.
+
+Suggest only skills that are installed. Message count is a stand-in for size: a short chat with big files, or one long job, can use more. You can't see their usage or limit, so never say how much is left or promise a saving. If they ask, have them open Settings, then Usage, and tell you what it says.
+
+Never put pay, customer names, other people's names or anything private anywhere in the reply: not on the card, not in the text around it, not in a button. If a chat title has something private in it, say "one of your chats." Read the whole reply once for names before you send it.
+
+## Show the card
+Use the inline visual tool if there is one, with this look: a navy to teal header that drifts slowly (#0B2545, #12466B, #0E6E78), a sailboat icon and "Windward Trim", then one plain headline with the finding. Below it: up to three chats used in the last 7 days with their message counts and a bar, the tips with a button each, and the reminder line. It must read well as a still picture on a phone, and the motion stops for people who turn motion off. Buttons send the plain words the person would say, such as "Wrap this up".
+
+If there's no visual tool, write the same thing in a few short lines that start with "**Windward Trim**".
+
+After the card, write one or two sentences. Don't repeat the card.
+
+## The reminder
+On the first check, see whether a Trim reminder already exists. If not, put this on the card: "Want a nudge to do this every Monday?" On a yes, ask only what day and time suits them, and suggest Monday morning around when they start work. The reminder shows up in Claude, in their chat list. Don't ask about phone or email, and set the task with no notifications. Turn on a phone alert or email only if they ask for it themselves.
+
+Then make one weekly scheduled task with exactly this instruction:
+
+> Windward Trim reminder. Write it for a small business owner.
+>
+> Look at saved memory, the installed skills and the account's scheduled tasks (count, names and how often they run). Don't look for past chats: a scheduled run can't see them. Don't open email, files or any connected app. Change nothing: don't create, edit, delete or send anything to anyone, and don't write to memory. Don't search the web.
+>
+> Then write a very short message:
+> 1. One line starting with "Trim tip:" with the single most useful thing you saw. For example, work done by hand that an installed skill already does (name the skill and what to say to start it), or a scheduled task that runs more often than anyone would act on it. Use only what you really saw. If nothing stands out, say "Nothing needs fixing this week."
+> 2. Then this line: "Open a new chat and say: Run Trim check."
+>
+> Use plain words. Don't mention tools, tokens, projects, Cowork, pay, customer names or other people's names. Don't say how much of their limit is left, because you can't see it. Nothing else in the message.
+
+The reminder needs no connected apps. If you can choose what the task gets, give it none. Claude may attach their apps by itself, so after you make the task, look at what it got. If email, files or other apps are attached, tell them plainly: "This reminder doesn't need your email or files. Open the task's settings and turn those off." Offer to walk them through it one step at a time. Never say they're off until you've checked. If you can't see what it got, ask them to look.
+
+Tell them the day and time, that it will be waiting in their chat list in Claude, and that they can say "stop the Trim reminder" any time. Never set it up without a yes. If they say no, don't ask again unless they bring it up.
+
+## Tips during the week
+If this skill is already in use in a chat and you notice the chat has moved to a different job, you may add one line that starts with "**Trim tip:**". Once per chat, at the end of your answer. Never hold up the answer to give a tip.
