@@ -4,7 +4,7 @@ Trim takes a quick look at how you've been using Claude and gives you one or two
 
 ## Use it
 
-Open a new chat and say "Run Trim check." Your card comes up with your tips. Long chats get buttons to wrap them up from where you are or open them. That needs Wrap Up, from this same library.
+Open a new chat and say "Run Trim check." Your card comes up with your tips. For each long chat, it shows you what to do: open it, then type "Wrap this up." That part needs Wrap Up, from this same library.
 
 Want it every week? Choose yes on the card and pick a time. The reminder shows up in Claude. Say "stop the Trim reminder" any time. The reminder doesn't need your email or files, so turn those off in its settings if they're on.
 

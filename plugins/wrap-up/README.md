@@ -6,8 +6,7 @@ Long chats can use up your Claude limit faster. This skill saves your place as s
 
 Say "practice the wrap-up" first. It uses a made-up chat. After that, say any of these:
 
-- "Wrap this up", then "Pick up payroll" (or whatever the job is) in a new chat
-- "Wrap up my [name] chat" to do it for a different chat without opening it
+- "Wrap this up", then tap the link to start your new chat. Or open one yourself and say "Pick up payroll" (or whatever the job is)
 - "Split this chat" when one chat holds several jobs
 - "Organize my files"
 - "Help me use less"

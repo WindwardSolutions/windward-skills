@@ -1,7 +1,7 @@
 # What changed
 
 ## 4.1.0
-Wrap up a different chat without opening it. Say "Wrap up my [name] chat." For a very long chat it reads the newest part, searches the rest, and tells you what it didn't read. Claude no longer opens the notes for you. You get a link at the end.
+Every wrap-up ends with a link that starts your new chat. Your next step is at the top of the notes, and the part meant for Claude is at the bottom. The message at the end is shorter, and Claude no longer opens the notes for you.
 
 ## 4.0.1
 Safer notes. Tax IDs, card numbers and other private numbers stay out of the sheets it saves. If two people or two periods share a job name, it asks before touching the notes that are there, and finished entries never get dropped. It writes down what it needs from photos and PDFs, because the originals stay in the old chat.

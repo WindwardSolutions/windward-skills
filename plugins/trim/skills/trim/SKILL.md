@@ -54,19 +54,18 @@ Suggest only skills that are installed. Message count is a stand-in for size: a 
 Never put pay, customer names, other people's names or anything private anywhere in the reply: not on the card, not in the text around it, not in a button. If a chat title has something private in it, say "one of your chats." Read the whole reply once for names before you send it.
 
 ## Show the card
-Use the inline visual tool if there is one, with this look: a navy to teal header that drifts slowly (#0B2545, #12466B, #0E6E78), a sailboat icon and "Windward Trim", then one plain headline with the finding. Below it: up to three chats used in the last 7 days with their message counts and a bar, the tips with a button each, and the reminder line. It must read well as a still picture on a phone, and the motion stops for people who turn motion off. Buttons send the plain words the person would say, such as "Wrap this up".
+Use the inline visual tool if there is one, with this look: a navy to teal header that drifts slowly (#0B2545, #12466B, #0E6E78), a sailboat icon and "Windward Trim", then one plain headline with the finding. Below it: up to three chats used in the last 7 days with their message counts, a bar and what to do, then any other kind of tip, and the reminder line. It must read well as a still picture on a phone, and the motion stops for people who turn motion off. Buttons send the plain words the person would say, such as "Wrap this up".
 
-**Give each long chat its own buttons,** right under its name, if the wrap-up skill is installed. A button here can only type into the chat it's in, so "Wrap this up" always means this chat. Never put it next to another chat's name.
+**Under each long chat, say exactly what to do.** Never make them look for it, and never give them two ways to choose from.
 
-| The chat | Buttons |
-|---|---|
-| This one | "Wrap this up" |
-| Another one, up to about 100 messages | "Wrap it up from here" first, which sends: Wrap up my "[chat title]" chat. Then "Open it" |
-| Another one, over about 100 messages | "Open it" first, then "Wrap it up from here" |
+- **Another chat:** a numbered line in normal-size text, not small print: "1. **Open this chat** 2. Type **Wrap this up**". "Open this chat" is the button, and it opens that chat by its link. A button here can't type into another chat, so never put a "Wrap this up" button next to another chat's name.
+- **This chat:** one button, "Wrap this up." It sends the words for them.
+- **A chat that's waiting on them:** the same line, plus what it's waiting for: "It's waiting on your answer about [subject]."
+- **If the wrap-up skill isn't installed:** "Use a new chat for your next job."
 
-"Open it" opens that chat by its link. Under it, put one short line: Then type: Wrap this up. If a title has something private in it, leave off "Wrap it up from here" and use only "Open it," because a button's words show in the chat. If the wrap-up skill isn't installed, give only "Open it" and suggest a new chat for the next job.
+Put the chat to do first at the top, and mark it "Start with this one" if there's more than one. Don't repeat the steps in a separate tips list.
 
-If there's no visual tool, write the same thing in a few short lines that start with "**Windward Trim**".
+If there's no visual tool, write the same thing in a few short lines that start with "**Windward Trim**", with a link on "Open this chat."
 
 After the card, write one or two sentences. Don't repeat the card.
 
