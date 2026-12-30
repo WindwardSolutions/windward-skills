@@ -64,17 +64,19 @@ Rules for what goes in:
 - Is anything private in there, or in a sheet you saved, that should be left out?
 - If you updated older notes, is every ALREADY DONE line still there?
 
-**5. Save and say so.** Save the notes as a Claude doc. They stay private to the person: never share them. Open the saved doc once and check that it's all there. Then send only this, filled in:
+**5. Save and say so.** Save the notes as a Claude doc. They stay private to the person: never share them. Read it back once, quietly, and check that it's all there. **Don't open the notes on their screen** with any tool that shows or opens a doc. The link in the message is enough, and they can tap it if they want to look. Then send only this, filled in:
 
 > **Your place is saved.** [Only if there are any:] Two things to check:
 > 1. [the most important open question from NOT SURE]
 > 2. [the next one]
 >
 > When you're ready, open a new chat and say **"Pick up [job]."**
+>
+> [Job notes, as a link]
 
 If something had to stay behind, add one line: "[Name] stays in this chat. I wrote down what the job needs from it."
 
-Link the notes. Show three questions at most and say how many more are in the notes. If they answer one, update the notes. Keep this chat, but do new work in the new one.
+Link the notes once, at the end. Show three questions at most and say how many more are in the notes. If they answer one, update the notes. Keep this chat, but do new work in the new one.
 
 **If you can't make a Claude doc here,** write the notes in the chat under the heading "WRAP-UP: [job]". A new chat may be able to look them up in past chats, but only on a paid plan, with "Search and reference chats" turned on in Settings, and only from the same place: a chat in a project can't see chats outside it, or the other way around. Say what applies in one line. If it won't work for them, tell them to copy the notes into the new chat.
 
