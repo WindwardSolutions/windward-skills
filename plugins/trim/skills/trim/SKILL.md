@@ -22,7 +22,10 @@ Keep the check itself small. Don't read whole chats and don't search the web.
 ## Run the check
 1. **Notes first.** Use the saved memory already in view. Look for work they keep doing by hand, and for anything an installed skill already does.
 2. **Latest chats.** List the 20 most recent, then keep the 10 newest that are real work. Leave out Trim checks and runs of scheduled tasks, because they pile up and push the long chats off the list. If fewer than 10 are left, use what's there.
-3. **Length.** Open each one at its first message only, one turn, just to see the total number of turns. Do the same for the current chat. The list doesn't show length.
+3. **Length.** Open each one at its first message only, one turn, just to see the total number of turns. Do the same for the current chat. The list doesn't show length. Then, for only the chats you'll put on the card, open the last message or two to see how each one ended:
+   - **Waiting on them:** Claude asked something and never got an answer, or the work stopped partway. Say so in a few words, such as "Waiting on your answer."
+   - **At a stopping point:** the last job was finished and nothing is waiting.
+   - **Can't tell:** say nothing about how it ended. Never call a chat finished because of its length or its title.
 4. **Scheduled tasks.** List the ones you can see and how often they run. Tasks kept on their computer may not show.
 5. **Last time.** Do one search for an earlier "Windward Trim" check. If there is one, say in a line whether its tip was taken and what changed. Say when it was in plain words, such as "earlier today" or "last Monday."
 6. **Ask one question.** "What did you have Claude do this week that took a long time?" Message counts miss this: one request that sends Claude clicking through a website or changing hundreds of records can outweigh a long chat. Ask it along with the card, and don't hold the card back for the answer. If the answer points to a better tip, give that tip in a line or two. Also ask, only if no scheduled tasks showed, whether they have any that run on their computer, and how often.
@@ -35,7 +38,8 @@ Two at most, the most useful first. Only what you saw. If two chats need the sam
 | What you saw | Tip |
 |---|---|
 | The current chat is over about 60 messages, or holds several jobs | Wrap this up, new chat for the next job |
-| Another chat over about 60 messages that was used in the last 7 days | Start fresh for its next job |
+| Another chat over about 60 messages that was used in the last 7 days | Wrap it up, then start fresh for its next job |
+| A long chat that is waiting on them | Answer it first or wrap it up with the question in the notes. Say what it's waiting for |
 | One request that took Claude a long time, by their own answer | Do less per run: only what's new, only the records that need it, or a direct connection instead of clicking through a website |
 | The same subject spread over several long chats | Build a baseline, if the wrap-up skill has it |
 | A scheduled task running hourly or more | Run it when someone will act on it |
@@ -51,6 +55,16 @@ Never put pay, customer names, other people's names or anything private anywhere
 
 ## Show the card
 Use the inline visual tool if there is one, with this look: a navy to teal header that drifts slowly (#0B2545, #12466B, #0E6E78), a sailboat icon and "Windward Trim", then one plain headline with the finding. Below it: up to three chats used in the last 7 days with their message counts and a bar, the tips with a button each, and the reminder line. It must read well as a still picture on a phone, and the motion stops for people who turn motion off. Buttons send the plain words the person would say, such as "Wrap this up".
+
+**Give each long chat its own buttons,** right under its name, if the wrap-up skill is installed. A button here can only type into the chat it's in, so "Wrap this up" always means this chat. Never put it next to another chat's name.
+
+| The chat | Buttons |
+|---|---|
+| This one | "Wrap this up" |
+| Another one, up to about 100 messages | "Wrap it up from here" first, which sends: Wrap up my "[chat title]" chat. Then "Open it" |
+| Another one, over about 100 messages | "Open it" first, then "Wrap it up from here" |
+
+"Open it" opens that chat by its link. Under it, put one short line: Then type: Wrap this up. If a title has something private in it, leave off "Wrap it up from here" and use only "Open it," because a button's words show in the chat. If the wrap-up skill isn't installed, give only "Open it" and suggest a new chat for the next job.
 
 If there's no visual tool, write the same thing in a few short lines that start with "**Windward Trim**".
 

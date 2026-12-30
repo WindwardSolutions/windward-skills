@@ -4,13 +4,13 @@ Trim takes a quick look at how you've been using Claude and gives you one or two
 
 ## Use it
 
-Open a new chat and say "Run Trim check." Your card comes up with your tips.
+Open a new chat and say "Run Trim check." Your card comes up with your tips. Long chats get buttons to wrap them up from where you are or open them. That needs Wrap Up, from this same library.
 
 Want it every week? Choose yes on the card and pick a time. The reminder shows up in Claude. Say "stop the Trim reminder" any time. The reminder doesn't need your email or files, so turn those off in its settings if they're on.
 
 ## What it looks at
 
-Your recent chats (titles, how long they are, the first message, and short pieces of what's in them), your saved notes, your scheduled tasks and your installed skills. Saying "Run Trim check" is your OK to look. It doesn't change any of your work.
+Your recent chats (titles, how long they are, the first and last messages, and short pieces of what's in them), your saved notes, your scheduled tasks and your installed skills. Saying "Run Trim check" is your OK to look. It doesn't change any of your work.
 
 If you share a login, it sees the other person's chats too, and they can see your check.
 
