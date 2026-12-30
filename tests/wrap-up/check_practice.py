@@ -4,7 +4,7 @@ A rough text check. A person still reads the file."""
 import re, sys
 HEADS = ["FOR CLAUDE IN THE NEW CHAT", "WHAT WE'RE DOING", "NEXT STEP", "WAITING FOR YOUR OK",
          "NOT SURE, CHECK FIRST", "ALREADY DONE, DON'T DO AGAIN", "HOW WE DO IT", "FIGURES TO KEEP",
-         "FILES TO BRING", "LATER, NOT STARTED", "LEFT OUT ON PURPOSE"]
+         "WHERE THINGS ARE", "LATER, NOT STARTED", "LEFT OUT ON PURPOSE"]
 
 def sections(t):
     out, cur = {}, None
@@ -35,7 +35,7 @@ def check(t):
     need(re.search("open|closed", steps), "closed-settlement step missing")
     need("115" in steps and re.search(r"DEF[^.]*driver", steps), "DEF rule wrong or missing")
     need(not re.search(r"DEF is on the company", t), "old DEF rule kept")
-    need("Fuel_Check_v3" in files and re.search("download it", files, re.I) and "FuelDownload_Dec" in files, "files missing")
+    need("Fuel_Check_v3" in files and re.search("stuck in the old chat", files, re.I) and "FuelDownload_Dec" in files, "files missing")
     need("Fuel_Check_v1" not in files and "Fuel_Check_v2" not in files, "old file versions listed")
     need("1099" in g(HEADS[9]), "1099 reminder missing")
     need("green" not in t.lower(), "dropped idea kept")

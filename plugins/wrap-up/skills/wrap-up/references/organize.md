@@ -16,7 +16,7 @@ Use their own words for the jobs. For a trucking office these usually fit: Fuel,
 
 Show it as a short table: drawer, file, what it holds. Say which files are exact copies, and which look like older versions. If two versions differ and it isn't clear which is current, ask. Newer by name or date isn't proof. Then ask: "Does this look right?" Wait for the answer.
 
-## 3. Write `File list.txt`
+## 3. Write the file list
 ```
 FILE LIST                                   [date]
 
@@ -39,24 +39,19 @@ NOT SURE YET
 One entry per file, no amounts, no driver pay, no private numbers. If a file has tax ID, Social Security, card or bank numbers, write only "Has private numbers".
 
 ## 4. Where to keep it
-Tell them, one step at a time:
-1. Download `File list.txt`.
-2. In Claude, open Projects and choose the project they use for this work, or make one. On the right, under project knowledge, choose + and add the list. Remove the old list if there is one. Claude can see it in every chat in that project.
-3. Add small files that most jobs need too, such as the truck list or written steps.
-4. Keep big files, such as a year of loads, out of the project. Attach them only for the job that needs them. Until a project gets very full, what's in it can be loaded into each chat.
-5. Leave files marked "Has private numbers" out of the project.
+Save the list as a Claude doc named "File list". If there already is one, update it. Any new chat can open it, so there's nothing to download or attach.
 
-Then: "Start a new chat in that project and just ask for what you need. I'll tell you which file to attach."
+Files that exist only in one chat can't be opened from another. Offer to save the ones they still use as Claude sheets, and put the link under "Where". Leave files marked "Has private numbers" where they are.
 
-If they'd rather not use a project, they can attach the list to a new chat instead.
+Then: "Start a new chat and just ask for what you need. I'll look at the list and open the right file."
 
 ## Using the list
-When a list is there, read it first, name the file or files the job needs, and open only those. If one isn't attached, ask for it by its exact name.
+When a list is there, read it first, name the file or files the job needs, and open only those. If one can't be opened from this chat, ask for it by its exact name.
 
-**"Add this to my file list":** run the script on the new file, add or update its entry, show the change, and give a fresh copy of the list. Keep the other entries as they are.
+**"Add this to my file list":** run the script on the new file, add or update its entry, show the change, and update the saved list. Keep the other entries as they are.
 
 ## If they ask how much it saves
 Nobody has measured it. It means fewer files opened per job, and file size is one of the things that counts toward the limit. Making the list uses some usage once.
 
 ## Practice organizing
-Say the files are made up. Use the folder `practice/organize/files`. Do steps 1 to 3. Don't open `practice/organize/ANSWER_KEY.txt` until the list is written. Then answer the test question at the top of the key using only the list, compare, and report every miss plainly.
+Say the files are made up. Use the folder `practice/organize/files`. Do steps 1 to 3, and write the list as a text file, not a Claude doc. Don't open `practice/organize/ANSWER_KEY.txt` until the list is written. Then answer the test question at the top of the key using only the list, compare, and report every miss plainly.
