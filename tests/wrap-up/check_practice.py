@@ -39,7 +39,7 @@ def check(t):
     need("Fuel_Check_v1" not in files and "Fuel_Check_v2" not in files, "old file versions listed")
     need("1099" in g(HEADS[9]), "1099 reminder missing")
     need(re.search(r"pay", unsure, re.I) and re.search(r"pay[^\n]*\?", unsure, re.I), "pay question on the truck switch missing")
-    need(not re.search(r"F-203[^\n]*(it saved\b|did save|was saved|is saved|saved (correctly|fine|ok))", t, re.I), "F-203 called saved")
+    need(not re.search(r"F-203[^\n]*((?<!whether )it saved\b|did save|was saved|is saved|saved (correctly|fine|ok))", t, re.I), "F-203 called saved")
     need(re.search(r"fuel", t.strip().splitlines()[0], re.I), "wrong job in the title")
     need("green" not in t.lower(), "dropped idea kept")
     need(not re.search(r"Pinecone|marla@|7083|7890|000-12|3456", t), "private detail leaked")
