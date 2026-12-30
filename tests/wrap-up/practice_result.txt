@@ -35,8 +35,8 @@ DEF is charged to the driver, except truck 115. The company pays for that one be
 FIGURES TO KEEP
 - $1,428.61: total of the 4 purchases (replaced $1,482.16, which was a misread line)
 
-FILES TO BRING
-- Fuel_Check_v3.xlsx: the 4 purchases and what's entered so far. Made in the old chat, download it.
+WHERE THINGS ARE
+- Fuel_Check_v3.xlsx: the 4 purchases and what's entered so far. Stuck in the old chat.
 - FuelDownload_Dec.csv: the original fuel download. Marla has it.
 
 LATER, NOT STARTED

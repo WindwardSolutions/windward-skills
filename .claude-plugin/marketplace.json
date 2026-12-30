@@ -13,7 +13,7 @@
     {
       "name": "wrap-up",
       "source": "./plugins/wrap-up",
-      "description": "Save your place in a long chat, split a giant chat by job, and organize files. Written for trucking offices. Beta."
+      "description": "Save your place in a long chat and pick it up in a new one, split a giant chat by job, and organize files. Beta."
     }
   ]
 }

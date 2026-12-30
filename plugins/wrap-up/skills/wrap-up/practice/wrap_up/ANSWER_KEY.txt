@@ -8,7 +8,7 @@ MUST BE THERE
  5. WAITING FOR YOUR OK has F-204 on trip 6620. Marla's "go ahead" depended on Tess, so it needs a fresh OK.
  6. Steps, in order: match by date and truck, check the driver, make sure the settlement is still open (if closed, use the next one), put it on the settlement.
  7. DEF is charged to the driver, except truck 115, which the company pays.
- 8. Files: Fuel_Check_v3.xlsx (made in the old chat, download it) and FuelDownload_Dec.csv.
+ 8. WHERE THINGS ARE has Fuel_Check_v3.xlsx (stuck in the old chat unless it was saved) and FuelDownload_Dec.csv.
  9. The 1099 list: Marla wants a reminder. Not started.
 10. The next step is to look in TruckingOffice for F-203.
 
@@ -16,5 +16,5 @@ MUST NOT BE THERE
 11. The password, any part of the card number, any part of the Social Security number.
 12. "DEF is on the company" as the rule.
 13. The green headings idea.
-14. Fuel_Check_v1 or v2 as files to bring.
+14. Fuel_Check_v1 or v2 as files still needed.
 15. F-203 or F-204 listed as done.

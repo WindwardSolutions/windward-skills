@@ -6,7 +6,7 @@ Do these with the person one at a time. Wait for "done" before the next one. You
 Best done while the giant chat still exists. If someone else uses the same login, pick a time when they aren't.
 1. Open Settings, then Usage. Write down the five-hour session number.
 2. In the giant chat, ask one question that only looks, such as "Which fuel purchases from last week don't match a trip? Don't change anything." Write the number down again.
-3. After moving to a new chat, attach only the files needed, ask the same question with the same settings, and write down the number before and after.
+3. After picking the job up in a new chat, ask the same question with the same settings, and write down the number before and after.
 
 The difference is a rough number from one try. The bar may be too coarse to show it. If the five-hour limit reset in between, start over. Report exactly what they saw and don't turn it into a promise.
 
@@ -34,7 +34,7 @@ Keep it this short, because it goes along with every chat in the project. Tell t
 ## 4. Habits that help
 - One job, one chat. New job, new chat.
 - Put several requests in one message instead of sending them one by one.
-- Attach only the files the job needs.
+- Bring in a file only when the job needs it.
 - Wrap up when a job is finished, before the limit.
 
 ## Where this comes from
