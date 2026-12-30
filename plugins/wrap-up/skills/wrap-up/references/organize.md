@@ -41,7 +41,7 @@ One entry per file, no amounts, no driver pay, no private numbers. If a file has
 ## 4. Where to keep it
 Save the list as a Claude doc named "File list". If there already is one, update it. Any new chat can open it, so there's nothing to download or attach.
 
-Files that exist only in one chat can't be opened from another. Offer to save the ones they still use as Claude sheets, and put the link under "Where". Leave files marked "Has private numbers" where they are.
+Files that exist only in one chat can't be opened from another. Offer to save the spreadsheets they still use as Claude sheets, and put the link under "Where". Leave files marked "Has private numbers" where they are. If a job needs the rest of one, save a sheet without the private columns and check that they're gone.
 
 Then: "Start a new chat and just ask for what you need. I'll look at the list and open the right file."
 

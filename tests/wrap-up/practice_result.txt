@@ -19,7 +19,7 @@ WAITING FOR YOUR OK
 
 NOT SURE, CHECK FIRST
 1. F-203, 12/06, truck 108, Dale Pruitt, $295.10, trip 6618. Save was clicked and the page froze. Nobody has seen whether it saved. TruckingOffice will show it.
-2. F-204, 12/08, truck 115, Tess Holloway, $332.46. No matching trip for truck 115. Claude's guess: trucks 115 and 112 were switched, because trip 6620 (truck 112) stopped in the same town that day. Marla is asking Tess.
+2. F-204, 12/08, truck 115, Tess Holloway, $332.46. No matching trip for truck 115. Claude's guess: trucks 115 and 112 were switched, because trip 6620 (truck 112) stopped in the same town that day. Marla is asking Tess. Does this change anyone's pay? Nobody has answered.
 
 ALREADY DONE, DON'T DO AGAIN
 1. F-201, 12/03, truck 108, Dale Pruitt, $412.30, trip 6611, Deduct from Driver Pay. Entered in TruckingOffice, opened again and correct.
