@@ -1,0 +1,7 @@
+{
+  "name": "trim",
+  "displayName": "Windward Trim",
+  "version": "0.8.0",
+  "description": "A quick look at how you use Claude, with one or two tips to get more out of it. Beta.",
+  "author": { "name": "Windward" }
+}

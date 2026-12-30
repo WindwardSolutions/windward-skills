@@ -14,6 +14,11 @@
       "name": "wrap-up",
       "source": "./plugins/wrap-up",
       "description": "Save your place in a long chat and pick it up in a new one, split a giant chat by job, and organize files. Beta."
+    },
+    {
+      "name": "trim",
+      "source": "./plugins/trim",
+      "description": "A quick look at how you use Claude, with one or two tips to get more out of it. Beta."
     }
   ]
 }
