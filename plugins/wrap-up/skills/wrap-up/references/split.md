@@ -2,7 +2,7 @@
 
 One chat that holds fuel, payroll and 1099s carries all of it with every message. After a split, each job has its own chat and carries only what it needs.
 
-Every message in the giant chat is a big one, so use as few as you can: one plan to approve, then all the files at once.
+Every message in the giant chat is a big one, so use as few as you can: one plan to approve, then all the notes at once.
 
 ## 1. Change list first
 Ask: "Do you have a saved list of everything Claude changed in here?" If not, make it before splitting, because a split can lose small details. Save it as a Claude doc named "Change list [date]", or a Claude sheet when it's long: number each change with what was changed, where, before, after, why, and whether it was seen afterward. Write "not known" where the chat doesn't show it. Only look. Change nothing. For hundreds of changes, use code and a spreadsheet, and show the count, not every row.
@@ -20,7 +20,7 @@ Use their words for the jobs, seven at most. Say which job has to finish before 
 Ask: "Does this split look right?" and wait.
 
 ## 3. Write all the notes together
-- One set of notes, as a Claude doc, for each open job, using the layout, names and rules in `SKILL.md`, including updating notes that already exist. Put only that job in it.
+- One set of notes, as a Claude doc, for each open job, using the layout, names and rules in `SKILL.md`, including how to handle notes that already exist, private numbers, photos and PDFs. Put only that job in it.
 - One doc named "Finished jobs" for the rest: job, what was entered or changed, where, exact figures.
 - A step, rule or open question that matters to two jobs goes in both files, with "Also affects: [job]".
 - An entry or change goes under ALREADY DONE in one file only, the job it belongs to. If another job needs to know, mention it under FIGURES TO KEEP with "done under [job]".
@@ -28,7 +28,7 @@ Ask: "Does this split look right?" and wait.
 - If one job waits on another, make that the NEXT STEP or put it at the top of NOT SURE.
 
 ## 4. Check nothing fell out
-Count, then say the count: every numbered change on the change list is in exactly one file. Every open question, every OK they're waiting to give and every reminder is in at least one. Every miles or route fix has a pay answer, or its question is in Payroll. If a count is off, find the missing one before handing over.
+Count, then say the count: every numbered change on the change list is in exactly one file. If older notes were updated, none of their ALREADY DONE lines are gone. Every open question, every OK they're waiting to give and every reminder is in at least one. Every miles or route fix has a pay answer, or its question is in Payroll. If a count is off, find the missing one before handing over.
 
 ## 5. Hand over
 > **Your big chat is now [number] small ones.** There's nothing to download.

@@ -1,5 +1,8 @@
 # What changed
 
+## 4.0.1
+Safer notes. Tax IDs, card numbers and other private numbers stay out of the sheets it saves. If two people or two periods share a job name, it asks before touching the notes that are there, and finished entries never get dropped. It writes down what it needs from photos and PDFs, because the originals stay in the old chat.
+
 ## 4.0.0
 Nothing to download or attach. "Wrap this up" now saves short notes in Claude, one set for each job, and updates them each time. In a new chat, say "Pick up" and the job name. It reads only the notes, then opens other things as you ask for them. Works for any kind of business.
 

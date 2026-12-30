@@ -38,8 +38,11 @@ def check(t):
     need("Fuel_Check_v3" in files and re.search("stuck in the old chat", files, re.I) and "FuelDownload_Dec" in files, "files missing")
     need("Fuel_Check_v1" not in files and "Fuel_Check_v2" not in files, "old file versions listed")
     need("1099" in g(HEADS[9]), "1099 reminder missing")
+    need(re.search(r"pay", unsure, re.I) and re.search(r"pay[^\n]*\?", unsure, re.I), "pay question on the truck switch missing")
+    need(not re.search(r"F-203[^\n]*(did save|was saved|is saved|saved (correctly|fine|ok))", t, re.I), "F-203 called saved")
+    need(re.search(r"fuel", t.strip().splitlines()[0], re.I), "wrong job in the title")
     need("green" not in t.lower(), "dropped idea kept")
-    need(not re.search(r"Pinecone|7083|7890|000-12|3456", t), "private detail leaked")
+    need(not re.search(r"Pinecone|marla@|7083|7890|000-12|3456", t), "private detail leaked")
     return bad
 
 def selftest(t):
@@ -50,6 +53,8 @@ def selftest(t):
      "F-203 called done": t.replace("\nHOW WE DO IT", "3. F-203 entered in TruckingOffice\n\nHOW WE DO IT"),
      "wrong amount on done entry": t.replace("$412.30", "$421.30"), "guess as fact": t.replace("Claude's guess: trucks", "Trucks"),
      "step lost": re.sub(r"3\. Make sure.*\n", "", t), "old DEF rule": t.replace("DEF is charged to the driver, except truck 115.", "DEF is on the company."),
+     "pay question lost": re.sub(r" Does this change anyone.s pay\?[^\n]*", "", t), "email left in": t + "\nmarla@example.com",
+     "F-203 marked saved": t.replace("Nobody has seen whether it saved.", "It was saved."), "wrong job title": t.replace("December fuel into TruckingOffice", "Payroll", 1),
      "old file": t.replace("Fuel_Check_v3", "Fuel_Check_v2"), "reminder lost": t.replace("1099", "tax"),
      "approval lost": t.replace("put it on trip 6620", "enter it"), "section dropped": t.replace("NOT SURE, CHECK FIRST", "OTHER")}
     miss = [k for k, v in m.items() if v == t or not check(v)]
