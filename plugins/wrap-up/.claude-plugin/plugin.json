@@ -1,7 +1,7 @@
 {
   "name": "wrap-up",
   "displayName": "Wrap Up and Organize",
-  "version": "4.0.1",
+  "version": "4.1.0",
   "description": "Save your place in a long chat and pick it up in a new one from short notes. Split a giant chat by job, and keep a list of what each file holds. Beta.",
   "author": { "name": "Windward" }
 }

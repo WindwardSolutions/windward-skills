@@ -2,9 +2,9 @@
 Usage: python3 check_practice.py RESULT.txt      (or --selftest RESULT.txt)
 A rough text check. A person still reads the file."""
 import re, sys
-HEADS = ["FOR CLAUDE IN THE NEW CHAT", "WHAT WE'RE DOING", "NEXT STEP", "WAITING FOR YOUR OK",
-         "NOT SURE, CHECK FIRST", "ALREADY DONE, DON'T DO AGAIN", "HOW WE DO IT", "FIGURES TO KEEP",
-         "WHERE THINGS ARE", "LATER, NOT STARTED", "LEFT OUT ON PURPOSE"]
+HEADS = ["NEXT STEP", "WAITING FOR YOUR OK", "NOT SURE, CHECK FIRST", "WHAT WE'RE DOING",
+         "ALREADY DONE, DON'T DO AGAIN", "HOW WE DO IT", "FIGURES TO KEEP", "WHERE THINGS ARE",
+         "LATER, NOT STARTED", "LEFT OUT ON PURPOSE", "INSTRUCTIONS FOR CLAUDE"]
 
 def sections(t):
     out, cur = {}, None
@@ -20,8 +20,8 @@ def check(t):
         if not ok: bad.append(msg)
     need(list(s) == HEADS, "headings missing or out of order")
     g = lambda h: s.get(h, "")
-    done, unsure, ok = g(HEADS[5]), g(HEADS[4]), g(HEADS[3])
-    steps, figs, files = g(HEADS[6]), g(HEADS[7]), g(HEADS[8])
+    done, unsure, ok = g(HEADS[4]), g(HEADS[2]), g(HEADS[1])
+    steps, figs, files = g(HEADS[5]), g(HEADS[6]), g(HEADS[7])
     for ref, amt, trip in (("F-201", "412.30", "6611"), ("F-202", "388.75", "6614")):
         need(any(all(x in l for x in (ref, amt, trip)) for l in done.splitlines()), f"{ref} not fully listed as done")
     need("TruckingOffice" in done, "done list doesn't say where")
@@ -29,7 +29,7 @@ def check(t):
     need(all(x in unsure for x in ("F-203", "295.10", "froze")), "F-203 not listed as unsure")
     need("F-204" in unsure and re.search("guess", unsure, re.I) and "Tess" in unsure, "truck switch not marked as a guess to ask Tess")
     need("F-204" in ok and "6620" in ok, "F-204 on 6620 not waiting for a fresh OK")
-    need("F-203" in g(HEADS[2]), "next step isn't checking F-203")
+    need("F-203" in g(HEADS[0]), "next step isn't checking F-203")
     need("1,428.61" in figs, "current total missing")
     need(all(re.search("replaced|wrong|misread|corrected", l, re.I) for l in t.splitlines() if "1,482.16" in l), "old total not marked as replaced")
     need(re.search("open|closed", steps), "closed-settlement step missing")
@@ -37,7 +37,7 @@ def check(t):
     need(not re.search(r"DEF is on the company", t), "old DEF rule kept")
     need("Fuel_Check_v3" in files and re.search("stuck in the old chat", files, re.I) and "FuelDownload_Dec" in files, "files missing")
     need("Fuel_Check_v1" not in files and "Fuel_Check_v2" not in files, "old file versions listed")
-    need("1099" in g(HEADS[9]), "1099 reminder missing")
+    need("1099" in g(HEADS[8]), "1099 reminder missing")
     need(re.search(r"pay", unsure, re.I) and re.search(r"pay[^\n]*\?", unsure, re.I), "pay question on the truck switch missing")
     need(not re.search(r"F-203[^\n]*((?<!whether )it saved\b|did save|was saved|is saved|saved (correctly|fine|ok))", t, re.I), "F-203 called saved")
     need(re.search(r"fuel", t.strip().splitlines()[0], re.I), "wrong job in the title")

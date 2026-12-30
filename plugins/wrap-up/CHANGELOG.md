@@ -1,5 +1,8 @@
 # What changed
 
+## 4.1.0
+It now looks for things that got buried in a long chat, such as a question nobody answered, and tells you what's done and what's still open. Every wrap-up ends with a link that starts your new chat. Your next step is at the top of the notes, and the part meant for Claude is at the bottom. The message at the end is shorter, and Claude no longer opens the notes for you.
+
 ## 4.0.1
 Safer notes. Tax IDs, card numbers and other private numbers stay out of the sheets it saves. If two people or two periods share a job name, it asks before touching the notes that are there, and finished entries never get dropped. It writes down what it needs from photos and PDFs, because the originals stay in the old chat.
 

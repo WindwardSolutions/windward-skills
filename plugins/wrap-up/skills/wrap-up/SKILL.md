@@ -14,6 +14,7 @@ The new chat starts with only what is in the notes. A wrong or missing line can 
 - **"Organize my files"**, "add this to my file list", or a question about which file holds something: read `references/organize.md` and follow it. Skip the rest of this page.
 - **"Split this chat":** read `references/split.md`. It uses the layout and rules below.
 - **"Help me use less"**, or they keep hitting the limit: read `references/use_less.md`. Skip the rest of this page.
+- **They mean a different chat from this one:** don't read it from here, because that fills up this chat and misses things. Find it, and send only this: "1. **[Open this chat](its link)** 2. Type **Wrap this up**". If you can't find it, ask which one.
 - **Wrap up:** the steps below. If the chat holds several unfinished jobs, offer to split it instead.
 - **"Pick up [job]"**, "where did we leave off on [job]", or "carry on from this": go to "Picking up".
 - **Steps only:** go to "Steps-only copy".
@@ -24,6 +25,14 @@ The new chat starts with only what is in the notes. A wrong or missing line can 
 **1. Stop at a safe place.** Start no new work. If entries are being made right now, finish only the one in progress, then stop. Change nothing in their records, books, email or other programs as part of wrapping up.
 
 **2. Go back through the whole chat, from the first message.** If the early part has been shortened or you can't see it, look it up if you can. If you can't, say so under "Not sure", in the notes. Never fill a gap from memory or a likely guess.
+
+**Look for what got dropped.** In a long chat, things from early on get buried and nobody brings them back up. As you go through, list every:
+- question that never got an answer, yours or theirs
+- "later," "tonight" or "remind me" that never came up again
+- yes that was never acted on, and step that was started and not finished
+- date or deadline
+
+Check whether something later in the chat settled it. If it's still open, it goes in the notes: under WAITING FOR YOUR OK, NOT SURE or LATER, wherever it fits. Never leave one out because it's old or small.
 
 **3. Write the notes** with the layout below, for one job. Name them "[Job] notes", in the person's own words for the job, such as "Payroll notes".
 
@@ -63,37 +72,33 @@ Rules for what goes in:
 - Is anything private in there, or in a sheet you saved, that should be left out?
 - If you updated older notes, is every ALREADY DONE line still there?
 
-**5. Save and say so.** Save the notes as a Claude doc. They stay private to the person: never share them. Open the saved doc once and check that it's all there. Then send only this, filled in:
+**5. Save and say so.** Save the notes as a Claude doc. They stay private to the person: never share them. Read it back once, quietly, and check that it's all there. **Don't open the notes on their screen** with any tool that shows or opens a doc. The link in the message is enough, and they can tap it if they want to look. Then send only this, filled in:
 
-> **Your place is saved.** [Only if there are any:] Two things to check:
-> 1. [the most important open question from NOT SURE]
-> 2. [the next one]
+> **Your place is saved.** [number] things done, [number] still open.
 >
-> When you're ready, open a new chat and say **"Pick up [job]."**
+> [Only if you found one:] **This one was easy to miss:** [the most important thing that got dropped, in one line, and roughly when it came up]
+>
+> [Only if there is one, and it isn't the same thing:] **Check this first:** [the most important open question, in one line]
+>
+> **Next: [Start your new chat](link)**, then press send. If the box is empty, type **Pick up [job]**.
+>
+> [Job notes, as a link]
 
-If something had to stay behind, add one line: "[Name] stays in this chat. I wrote down what the job needs from it."
+**The start link** is `https://claude.ai/new?q=Pick%20up%20[job]`, with the job's name written for a web address, so a space is `%20`. Put only the job's name in it, never a number, a person's name or anything private. If the job's name has one, use a plain version in the link that still finds the notes.
 
-Link the notes. Show three questions at most and say how many more are in the notes. If they answer one, update the notes. Keep this chat, but do new work in the new one.
+**The counts have to be real.** Count the lines you wrote: done is ALREADY DONE, and open is WAITING FOR YOUR OK, NOT SURE and LATER together. If part of the chat couldn't be read, say "that I could see." Never say nothing was missed, and never make something up to fill the "easy to miss" line. If nothing got dropped, leave it out.
+
+Keep it that short. Other questions, leftovers and reminders belong in the notes, not here. Add a line only for something with a deadline in the next day, or a file the next step can't be done without: "[Name] stays in this chat." If they answer the question, update the notes. Keep this chat, but do new work in the new one.
 
 **If you can't make a Claude doc here,** write the notes in the chat under the heading "WRAP-UP: [job]". A new chat may be able to look them up in past chats, but only on a paid plan, with "Search and reference chats" turned on in Settings, and only from the same place: a chat in a project can't see chats outside it, or the other way around. Say what applies in one line. If it won't work for them, tell them to copy the notes into the new chat.
 
 ## Layout of the notes
 
-Use these headings in this order. Write "None" when a section is empty, so nobody wonders. Aim for one to two pages. Go longer only when the steps or entries need it.
+Use these headings in this order. The person's next step comes first, and the part meant for Claude comes last. Write "None" when a section is empty, so nobody wonders. Aim for one to two pages. Go longer only when the steps or entries need it.
 
 ```
 [JOB] NOTES                       [date and time updated]
 Working on this: [name, or "not said"]     Period: [when the job repeats]
-
-FOR CLAUDE IN THE NEW CHAT
-- Read these notes first and nothing else yet. Don't redo anything under ALREADY DONE.
-- An OK from the old chat doesn't count. Ask again before any entry or change.
-- Settle NOT SURE before making entries near it. Look at the live record first.
-- Open the things under WHERE THINGS ARE only when a step or a question needs one.
-- If something isn't in here, say so. Don't guess.
-
-WHAT WE'RE DOING
-[one or two sentences: the job and what finished looks like]
 
 NEXT STEP
 [one step]
@@ -103,6 +108,9 @@ WAITING FOR YOUR OK
 
 NOT SURE, CHECK FIRST
 [numbered: what is unclear, what would settle it, who to ask]
+
+WHAT WE'RE DOING
+[one or two sentences: the job and what finished looks like]
 
 ALREADY DONE, DON'T DO AGAIN
 [numbered: what, exact figures, where it was done, how it was seen]
@@ -124,12 +132,19 @@ LATER, NOT STARTED
 
 LEFT OUT ON PURPOSE
 [kinds only, such as "a password". Or "Nothing"]
+
+INSTRUCTIONS FOR CLAUDE
+- Read these notes first and nothing else yet. Don't redo anything under ALREADY DONE.
+- An OK from the old chat doesn't count. Ask again before any entry or change.
+- Settle NOT SURE before making entries near it. Look at the live record first.
+- Open the things under WHERE THINGS ARE only when a step or a question needs one.
+- If something isn't in here, say so. Don't guess.
 ```
 
 ## Picking up
 1. **Find the notes.** Look through their Claude docs for "[Job] notes". If two could fit, show both with the person, period and date, and ask. If there are none, look for a wrap-up or a master context document for that job in their docs, then in past chats. If you still find nothing, say so and ask which chat it was in. An older version of this skill saved a "Wrap-up" text file to their computer instead: if that's what they have, ask them to attach it this once, then save it as notes. Never make up where things stand.
-2. **Read only the notes.** Don't open the sheets, files or apps yet.
-3. **Reply in a few lines:** what's done, what's not sure, and the next step. Then ask if they want to start there. Don't recite the notes.
+2. **Read only the notes,** all the way to INSTRUCTIONS FOR CLAUDE at the end, and follow those. Notes from before version 4.1 have that part at the top, called FOR CLAUDE IN THE NEW CHAT. Don't open the sheets, files or apps yet.
+3. **Reply in a few lines:** what's done, how many things are still open, and the next step. If one has been open the longest or has a date coming up, name it, so it doesn't get buried again. Then ask if they want to start with the next step. Don't recite the notes.
 4. **Open things as they come up.** When a step or a question needs something, open just that one from WHERE THINGS ARE. If it's stuck in the old chat, first see if the notes already have the fact you need, or look in that chat if you can. Ask for the file only when the step can't be done without the original, and link the chat it's in. Then save what the job needs, by the same rules as wrapping up, so nobody has to ask again.
 5. If anything under NOT SURE touches the next step, settle that first by looking at the live record or asking.
 6. Ask for an OK before making any entry or change, even if the notes say it was approved.

@@ -31,14 +31,19 @@ Ask: "Does this split look right?" and wait.
 Count, then say the count: every numbered change on the change list is in exactly one file. If older notes were updated, none of their ALREADY DONE lines are gone. Every open question, every OK they're waiting to give and every reminder is in at least one. Every miles or route fix has a pay answer, or its question is in Payroll. If a count is off, find the missing one before handing over.
 
 ## 5. Hand over
-> **Your big chat is now [number] small ones.** There's nothing to download.
-> 1. [the most important open question, if any]
-> 2. Start with [job]. Open a new chat and say **"Pick up [job]."**
-> 3. Do the same for the next job when you get to it: [names].
+> **Your big chat is now [number] small ones.** [number] things done, [number] still open. There's nothing to download.
+>
+> [Only if you found one:] **This one was easy to miss:** [the most important thing that got dropped, in one line]
+>
+> [Only if there is one, and it isn't the same thing:] **Check this first:** [the most important open question, in one line]
+>
+> **Start with [job]: [Start your new chat](link)**, then press send. If the box is empty, type **Pick up [job]**.
+>
+> **When you get to them:** [each other job's name, as its own start link]
 >
 > Keep this big chat to look back at, but do new work in the small ones.
 
-Link each set of notes.
+The start link, the counts and how to look for what got dropped are explained in `SKILL.md`. Link each set of notes once, at the end. Don't open them on their screen.
 
 ## Practice splitting
 Say it's made up. Read `practice/split/big_chat.txt` as if it were this chat and do steps 1 to 4, treating the plan as approved. Write the practice files as text files, not Claude docs. Nobody has answered any question the chat leaves open. Don't open `practice/split/ANSWER_KEY.txt` until the files are written. Compare and report every miss plainly.
