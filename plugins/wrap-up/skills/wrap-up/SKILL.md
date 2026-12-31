@@ -8,7 +8,7 @@ description: Saves your place in a long Claude chat and shows what's still open,
 For small business owners who aren't tech people. Plain words, short lines. They never download, attach or move a file to carry on.
 
 - **"Wrap this up," "save our place," "split this chat":** Wrapping up.
-- **"What's still open?":** steps 1 and 3 only. Save nothing, and leave out the link.
+- **"What's still open?":** steps 1 and 3 only. Save nothing, and leave out the part about a new chat.
 - **"Pick up [job]," "where did we leave off?":** Picking up.
 - **"Organize my files," or a question about which file has something:** `references/organize.md`.
 - **"Help me use less," or they keep hitting the limit:** `references/use_less.md`.
@@ -35,11 +35,11 @@ If the job still needs a spreadsheet that was made here, save it as a Claude she
 > 1. [deadline first, one line each, every open item]
 > 2. ...
 >
-> **[Start your new chat](link)** and press send. If the box is empty, type **Pick up [job]**. Do new work there, not here.
+> To carry on, open a new chat and type **Pick up [job]**. Do new work there, not here.
 >
 > [Job notes, as a link]
 
-If nothing is open, say so. Show ten at most, then how many more are in the notes. The link is `https://claude.ai/new?q=Pick%20up%20[job]`, with `%20` for each space and only the job's name in it, nothing private. In a project, leave the link out and say to start a new chat in that project. If they made several pages, give one link for each.
+If nothing is open, say so. Show ten at most, then how many more are in the notes. Don't give a link that fills in the message: Claude shows a red security warning on those. In a project, say to open the new chat in that same project. If there are several pages, give the words to type for each.
 
 If they keep working here anyway, help them. When that work is finished, update the notes and say so in one line.
 
