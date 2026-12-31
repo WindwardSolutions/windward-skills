@@ -1,5 +1,8 @@
 # What changed
 
+## 0.9.1
+One direction for every long chat, even one that's waiting on you. Says when it's best to wrap up. If two people share a login, it reminds you to wrap up only your own chats.
+
 ## 0.9.0
 The card tells you exactly what to do for each long chat: open it, then type "Wrap this up." It also checks how a chat ended, so it tells you when one is waiting on your answer.
 

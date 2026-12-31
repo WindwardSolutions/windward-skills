@@ -15,7 +15,7 @@ Finish any fuel batch you're in the middle of first. Then:
 
 1. Add the library and install the same skill, using the steps above.
 2. Remove the old copy. Look under **Plugins** (or **Customize**, then **Skills** and **Plugins**) for the one you uploaded. If you see it in both places, or aren't sure which is which, ask us before removing anything.
-3. Start a new chat and say "practice the wrap-up" or "run the fuel practice."
+3. Start a new chat and say "What's still open?" in a long chat, or "run the fuel practice" in a new one.
 
 Your chats, files and wrap-up files stay where they are.
 
@@ -24,7 +24,7 @@ Your chats, files and wrap-up files stay where they are.
 | Skill | What it does |
 | :- | :- |
 | [TruckingOffice Fuel Update](plugins/truckingoffice-fuel) (beta) | Checks new fuel before it goes into TruckingOffice |
-| [Wrap Up and Organize](plugins/wrap-up) (beta) | Keeps chats small so you can carry on in a fresh one |
+| [Wrap Up and Organize](plugins/wrap-up) (beta) | Shows what's still open in a long chat and saves your place |
 | [Windward Trim](plugins/trim) (beta) | Looks at how you use Claude and gives you one or two tips |
 
 Each skill has a CHANGELOG with what changed in each version. The practice files are made up. No customer information belongs in this library.

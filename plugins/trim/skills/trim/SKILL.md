@@ -39,9 +39,8 @@ Two at most, the most useful first. Only what you saw. If two chats need the sam
 |---|---|
 | The current chat is over about 60 messages, or holds several jobs | Wrap this up, new chat for the next job |
 | Another chat over about 60 messages that was used in the last 7 days | Wrap it up, then start fresh for its next job |
-| A long chat that is waiting on them | Answer it first or wrap it up with the question in the notes. Say what it's waiting for |
+| A long chat that is waiting on them | Wrap it up. The open question goes on the list. Say what it's waiting for |
 | One request that took Claude a long time, by their own answer | Do less per run: only what's new, only the records that need it, or a direct connection instead of clicking through a website |
-| The same subject spread over several long chats | Build a baseline, if the wrap-up skill has it |
 | A scheduled task running hourly or more | Run it when someone will act on it |
 | Work done by hand that an installed skill does | Name that skill and what to say to start it |
 | Two people's work in one login | Give each person their own login |
@@ -61,9 +60,10 @@ Use the inline visual tool if there is one, with this look: a navy to teal heade
 - **Another chat:** a numbered line in normal-size text, not small print: "1. **Open this chat** 2. Type **Wrap this up**". "Open this chat" is the button, and it opens that chat by its link. A button here can't type into another chat, so never put a "Wrap this up" button next to another chat's name.
 - **This chat:** one button, "Wrap this up." It sends the words for them.
 - **A chat that's waiting on them:** the same line, plus what it's waiting for: "It's waiting on your answer about [subject]."
+- **Two people share this login,** and only if the saved notes say so: add "Only if this one is yours."
 - **If the wrap-up skill isn't installed:** "Use a new chat for your next job."
 
-Put the chat to do first at the top, and mark it "Start with this one" if there's more than one. Don't repeat the steps in a separate tips list.
+Put the chat to do first at the top, and mark it "Start with this one" if there's more than one. Don't repeat the steps in a separate tips list. If any chat needs wrapping up, add one line under the last one: "Best right after your limit resets. Do one at a time."
 
 If there's no visual tool, write the same thing in a few short lines that start with "**Windward Trim**", with a link on "Open this chat."
 
