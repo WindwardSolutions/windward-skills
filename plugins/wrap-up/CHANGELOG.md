@@ -1,5 +1,8 @@
 # What changed
 
+## 5.1.1
+The words to type in your new chat are now at the top of the card, above the list, so you see them first on a phone.
+
 ## 5.1.0
 A Windward card shows what's still open and the words to type in your new chat. Chats that cover a lot of jobs are sorted for you: up to five pages of notes, with small leftovers together under "Loose ends." If the card can't be shown, you get the same list as text.
 

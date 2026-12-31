@@ -48,11 +48,13 @@ If the job still needs a spreadsheet that was made here, save it as a Claude she
 
 Always show the card if there's an inline visual tool, including one you have to load first. Read `references/card.html`, fill in the brackets, add or remove rows, and change nothing else, even if the tool's own style advice differs. Then send only the links to the notes, on one line, plus one line for each thing they need to know: a part of the chat you couldn't see, a kind of private number you left out, or to use the same project. Only if there's no such tool, or it returns an error, send this instead:
 
-> **Your place is saved.** [N] still open:
+> **Your place is saved.** To carry on, open a new chat and type **Pick up [job]**.
+>
+> [N] still open:
 > 1. [deadline first, one line each]
 > 2. ...
 >
-> To carry on, open a new chat and type **Pick up [job]**. Long chats use up your limit sooner, and a fresh one helps keep your jobs from getting mixed up.
+> Long chats use up your limit sooner, and a fresh one helps keep your jobs from getting mixed up.
 >
 > [Job notes, as a link]
 
