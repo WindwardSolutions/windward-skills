@@ -1,5 +1,8 @@
 # What changed
 
+## 0.9.2
+The card now says why it matters: long chats use up your limit sooner, so start a new chat for a new topic.
+
 ## 0.9.1
 One direction for every long chat, even one that's waiting on you. Says when it's best to wrap up. If two people share a login, it reminds you to wrap up only your own chats.
 
