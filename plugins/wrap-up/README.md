@@ -4,7 +4,7 @@ Saves your place in a long chat and shows you what's still open, so you can carr
 
 ## Use it
 
-- **"Wrap this up"** when a job is finished or a chat gets long. You get a list of what's still open, one page of saved notes, and a link to start your new chat.
+- **"Wrap this up"** when a job is finished or a chat gets long. You get a card with what's still open and the words to type in your new chat. The notes are saved for you, on one page or a few if the chat covers a lot of jobs.
 - **"What's still open?"** any time. It only gives you the list.
 - **"Pick up payroll"** (or whatever the job is) in a new chat
 - **"Organize my files"** for a short list of what each file holds
