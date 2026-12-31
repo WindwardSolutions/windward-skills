@@ -1,18 +1,17 @@
 # Wrap Up and Organize (beta)
 
-Long chats can use up your Claude limit faster. This skill saves your place as short notes in Claude, so you can pick the job up in a new chat without downloading anything. Photos and PDFs stay in the old chat, so it writes down what the job needs from them. It can also split one giant chat into one chat per job, and make a short list of what each of your files holds.
+Saves your place in a long chat and shows you what's still open, so you can carry on in a new one. There's nothing to download.
 
 ## Use it
 
-Say "practice the wrap-up" first. It uses a made-up chat. After that, say any of these:
+- **"Wrap this up"** when a job is finished or a chat gets long. You get a list of what's still open, one page of saved notes, and a link to start your new chat.
+- **"What's still open?"** any time. It only gives you the list.
+- **"Pick up payroll"** (or whatever the job is) in a new chat
+- **"Organize my files"** for a short list of what each file holds
+- **"Help me use less"**
 
-- "Wrap this up", then tap the link to start your new chat. Or open one yourself and say "Pick up payroll" (or whatever the job is)
-- "Split this chat" when one chat holds several jobs
-- "Organize my files"
-- "Help me use less"
+Wrapping up uses some of your limit, so do one chat at a time. Right after your limit resets is a good time. We haven't measured how much it saves.
 
 ## Data
 
-The skill works inside your own Claude and sends nothing to Windward. It never moves, changes or deletes your files. It leaves private numbers, such as tax IDs and card numbers, out of what it saves. If you share a login, the other person can open your notes too.
-
-If Claude can't save a doc, it writes the notes in the chat instead. Finding those from a new chat needs a paid plan. We haven't measured how much it saves.
+It works inside your own Claude and sends nothing to Windward. It never moves, changes or deletes your files. It leaves private numbers, such as tax IDs and card numbers, out of what it saves. If you share a login, the other person can open your notes too.

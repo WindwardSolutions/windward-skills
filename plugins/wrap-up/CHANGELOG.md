@@ -1,5 +1,8 @@
 # What changed
 
+## 5.0.0
+Much shorter. "Wrap this up" now shows you everything that's still open, deadlines first, saves one page of notes, and gives you a link to your new chat. We tested the longer version against plain Claude on a made-up chat. Both found the same open items, so we took out what wasn't helping, including the made-up practice.
+
 ## 4.1.0
 It now looks for things that got buried in a long chat, such as a question nobody answered, and tells you what's done and what's still open. Every wrap-up ends with a link that starts your new chat. Your next step is at the top of the notes, and the part meant for Claude is at the bottom. The message at the end is shorter, and Claude no longer opens the notes for you.
 
