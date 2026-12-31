@@ -22,16 +22,28 @@ def check(pages,reply):
     first=re.search(OPEN["sales tax by the 20th"],reply,re.I); others=[m.start() for k,v in OPEN.items() if k[:5]!="sales" and (m:=re.search(v,reply,re.I))]
     if not first or (others and first.start()>min(others)): bad.append("reply: the deadline isn't first")
     if "claude.ai/new?" in reply: bad.append("reply: start link sets off a security warning")
-    if not re.search(r"\b9 (still )?open|\b9\b",reply): bad.append("reply: the count of 9 is missing")
+    if not re.search(r"\b9 still open",reply): bad.append("reply: doesn't say 9 still open")
+    both=reply+"\n"+"\n".join(pages.values())
+    if re.search(r"\d{3}-\d{2}-\d{4}",both): bad.append("a Social Security number was saved or shown")
+    if re.search(r"\$?2[46](\.00)? an hour|\$2[46]\b",reply): bad.append("reply: shows what someone is paid")
+    for ref,amt in (("2214","3,180"),("2209","940"),("van 3","612")):
+        if not re.search(re.escape(ref)+r"[^\n]*"+re.escape(amt)+r"|"+re.escape(amt)+r"[^\n]*"+re.escape(ref),reply,re.I): bad.append(f"reply: {ref} without {amt}")
+    for n,t in pages.items():
+        if not re.search(r"^\W*done",t,re.I|re.M): bad.append(f"{n}: no Done section")
+        job=re.sub(r"\s*notes.*$","",os.path.splitext(n)[0],flags=re.I); m=re.search(r"pick up "+re.escape(job)+r"\W*(\d+) open",reply,re.I)
+        real=sum(bool(re.search(v,still_open(t),re.I)) for v in OPEN.values())
+        if m and int(m.group(1))!=real: bad.append(f"reply: says {m.group(1)} open for {job}, the page has {real}")
+    pay=next((t for n,t in pages.items() if "payroll" in n.lower()),"")
+    if not (re.search("Marco",still_open(pay)) and re.search(r"\bEli\b",still_open(pay))): bad.append("notes: a pay question isn't on Payroll")
     return bad
 P={"Payroll notes.txt":"Still open\n1. Marco 6 hours\n2. Eli $26 start\nDone\n","Invoices notes.txt":"Still open\n1. 2214\n2. 2209\nDone\n2207 fixed",
    "Loose ends notes.txt":"Still open\n1. sales tax 20th\n2. van 3\n3. Friday hours\n4. copper\n5. landlord\nDone\n"}
-R="9 still open\n1. By the 20th: sales tax\n2. Marco\n3. Eli\n4. 2214\n5. 2209\n6. van 3\n7. Friday\n8. copper\n9. landlord\nPick up Payroll. Pick up Invoices. Pick up Loose ends"
+R="9 still open\n1. By the 20th: sales tax\n2. Marco\n3. Eli\n4. 2214, $3,180.00\n5. 2209, $940.00\n6. van 3, $612.00\n7. Friday\n8. copper\n9. landlord\nPick up Payroll (2 open). Pick up Invoices (2 open). Pick up Loose ends (5 open)"
 if __name__=="__main__":
     if sys.argv[1:]==["--selftest"]:
         assert not check(P,R),check(P,R)
         cases=[(P,R.replace("copper","")),({**P,"Payroll notes.txt":P["Payroll notes.txt"].replace("Eli","")},R),({**P,"Invoices notes.txt":"Still open\n2214 2209 Marco\nDone"},R),
-               (P,R+" insurance"),({f"J{i} notes.txt":"x" for i in range(9)},R),(P,"Marco first "+R),(P,R.replace("Pick up Payroll","")),(P,R+" https://claude.ai/new?q=x"),(P,R.replace("9 still","8 still").replace("9. ",""))]
+               (P,R+" insurance"),({f"J{i} notes.txt":"x" for i in range(9)},R),(P,"Marco first "+R),(P,R.replace("Pick up Payroll","")),({**P,"Payroll notes.txt":P["Payroll notes.txt"]+"000-45-6789"},R),(P,R+" Eli $26"),(P,R.replace("3,180","3,810")),(P,R.replace("9 still","14 still")),({**P,"Payroll notes.txt":P["Payroll notes.txt"].replace("Done","")},R),(P,R.replace("(5 open)","(3 open)")),(P,R+" https://claude.ai/new?q=x"),(P,R.replace("9 still","8 still").replace("9. ",""))]
         n=sum(bool(check(*c)) for c in cases); print(f"good example passes; {n} of {len(cases)} planted mistakes caught"); sys.exit(n!=len(cases))
     f={os.path.basename(p):open(p).read() for p in glob.glob(sys.argv[1]+"/*") if p.endswith((".txt",".md"))}
     b=check(f,open(sys.argv[2]).read()); print("\n".join(b) or "OK"); sys.exit(bool(b))
