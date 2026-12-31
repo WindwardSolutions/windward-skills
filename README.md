@@ -26,6 +26,7 @@ Your chats, files and wrap-up files stay where they are.
 | [TruckingOffice Fuel Update](plugins/truckingoffice-fuel) (beta) | Checks new fuel before it goes into TruckingOffice |
 | [Wrap Up and Organize](plugins/wrap-up) (beta) | Shows what's still open in a long chat and saves your place |
 | [Windward Trim](plugins/trim) (beta) | Looks at how you use Claude and gives you one or two tips |
+| [Windward Crew Check](plugins/crew-check) (beta) | Looks at how your skills and scheduled tasks are built and what is worth changing |
 
 Each skill has a CHANGELOG with what changed in each version. The practice files are made up. No customer information belongs in this library.
 
