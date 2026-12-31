@@ -1,5 +1,8 @@
 # What changed
 
+## 5.1.0
+A Windward card shows what's still open and the words to type in your new chat. Chats that cover a lot of jobs are sorted for you: up to five pages of notes, with small leftovers together under "Loose ends." If the card can't be shown, you get the same list as text.
+
 ## 5.0.1
 Took out the link that started your new chat, because Claude shows a red security warning when a link fills in your message. Now you open a new chat and type "Pick up" and the job name.
 

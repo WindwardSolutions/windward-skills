@@ -1,7 +1,7 @@
 {
   "name": "wrap-up",
   "displayName": "Wrap Up and Organize",
-  "version": "5.0.1",
+  "version": "5.1.0",
   "description": "Save your place in a long chat, see what's still open, and carry on in a new one. Also keeps a list of what each file holds. Beta.",
   "author": { "name": "Windward" }
 }

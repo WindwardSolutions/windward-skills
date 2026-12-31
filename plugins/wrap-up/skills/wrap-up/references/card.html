@@ -1,0 +1,30 @@
+<h2 class="sr-only">Windward Wrap Up: your place is saved. The items still open, and the words to type in a new chat.</h2>
+<style>
+.wu{border:0.5px solid var(--border);border-radius:12px;overflow:hidden;background:var(--surface-2)}
+.wh{background:linear-gradient(100deg,#0B2545,#12466B,#0E6E78,#12466B,#0B2545);background-size:300% 100%;animation:wd 18s ease-in-out infinite alternate;color:#fff;padding:16px 18px}
+@keyframes wd{to{background-position:100% 0}}
+@media (prefers-reduced-motion:reduce){.wh{animation:none}}
+.sc{padding:14px 18px;border-top:0.5px solid var(--border)}
+.lb{font-size:13px;color:var(--text-secondary);margin:0 0 10px}
+.it{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;font-size:14px;line-height:1.5;margin:0 0 9px}
+.du{color:var(--text-warning);font-weight:500}
+.ty{border:0.5px solid var(--border-strong);border-radius:8px;padding:10px 12px;font-size:15px;font-weight:500;margin:0 0 8px;display:flex;justify-content:space-between;gap:10px}
+.ty span{font-size:13px;font-weight:400;color:var(--text-secondary);white-space:nowrap}
+</style>
+<div class="wu">
+<div class="wh">
+<div style="display:flex;align-items:center;gap:8px;font-size:14px"><i class="ti ti-sailboat" style="font-size:20px" aria-hidden="true"></i>Windward Wrap Up</div>
+<p style="margin:12px 0 0;font-size:20px;line-height:1.35;font-weight:500">Your place is saved</p>
+<p style="margin:4px 0 0;font-size:14px">[N] still open</p>
+</div>
+<div class="sc" style="border-top:0">
+<p class="lb">Still open, deadlines first</p>
+<div class="it"><span>1</span><span><span class="du">[Deadline:]</span> [item]</span></div>
+<div class="it"><span>2</span><span>[item]</span></div>
+</div>
+<div class="sc">
+<p class="lb">To carry on, open a new chat and type [this / one of these]</p>
+<div class="ty">Pick up [job]<span>[n] open</span></div>
+</div>
+<div class="sc"><p style="margin:0;font-size:13px;line-height:1.5;color:var(--text-secondary)">Long chats use up your limit sooner. A fresh one keeps your jobs from getting mixed up.</p></div>
+</div>

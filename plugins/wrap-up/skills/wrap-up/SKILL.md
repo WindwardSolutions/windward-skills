@@ -8,7 +8,7 @@ description: Saves your place in a long Claude chat and shows what's still open,
 For small business owners who aren't tech people. Plain words, short lines. They never download, attach or move a file to carry on.
 
 - **"Wrap this up," "save our place," "split this chat":** Wrapping up.
-- **"What's still open?":** steps 1 and 3 only. Save nothing, and leave out the part about a new chat.
+- **"What's still open?":** steps 1 and 4 only, as plain text. Save nothing, and leave out the part about a new chat.
 - **"Pick up [job]," "where did we leave off?":** Picking up.
 - **"Organize my files," or a question about which file has something:** `references/organize.md`.
 - **"Help me use less," or they keep hitting the limit:** `references/use_less.md`.
@@ -16,30 +16,44 @@ For small business owners who aren't tech people. Plain words, short lines. They
 
 ## Wrapping up
 
-**1. Go back through the whole chat, from the first message,** and find everything still open: questions nobody answered, "later" or "remind me," a yes nobody acted on, an entry nobody saw save, anything with a date. Leave out what was settled later. If the early part is shortened, look it up. If you can't, say which part you didn't see. Start no new work and change none of their records.
+**1. Go back through the whole chat, from the first message,** and find everything still open: questions nobody answered, "later" or "remind me," a yes nobody acted on, an entry nobody saw save, anything with a date. If you can't tell what a late "yes" or "later" was answering, it's still open. Leave out what was settled later. If the early part is shortened, look it up. If you can't, say which part you didn't see. Start no new work and change none of their records.
 
-**2. Save one page of notes** as a Claude doc named "[Job] notes," under about 500 words:
+**2. Sort it into pages.** Most chats need one page. With six or fewer things open, make one page, named for the main work in the chat, even if it covers several customers or tasks. The one exception is work that already has its own notes: update those.
+
+With more than six open:
+
+- Put things that belong to the same job together, in the person's own words for it.
+- A job with two or more things open gets its own page.
+- Single leftovers go together on one page, "Loose ends notes." If you aren't sure where something belongs, put it there.
+- Five pages at most, counting Loose ends. Finished topics get no page: put their Done lines on the page they fit best.
+- Every open item is on exactly one page. Count them before and after.
+
+Don't ask them to sort or approve this.
+
+**3. Save each page** as a Claude doc named "[Job] notes," under about 500 words:
 
 - **Still open:** numbered, deadlines first. For each: what it is, exact figures, and what would settle it.
-- **Done, don't do again:** entries, changes and things sent, with exact figures and where. Group routine ones, such as "87 receipts, R-3301 to R-3390."
+- **Done, don't do again:** entries, changes and things sent, with exact figures and where. Group routine ones, such as "86 receipts, R-3301 to R-3386," and list any gaps.
 - **Good to know:** their steps and rules, final figures, and links to what the job needs.
 - **Not finished in Claude:** only if a file stays in this chat. Name it and link this chat.
 
-If notes for that job already exist, update them. Never drop a Done line, and keep anything the person wrote. If they might belong to another person or period, ask first. If the chat holds several unrelated jobs, make one page for each.
+If notes for that job already exist, update them. Never drop a Done line, and keep anything the person wrote. If they might belong to another person or period, ask first.
 
 If the job still needs a spreadsheet that was made here, save it as a Claude sheet. Write down what it needs from photos and PDFs.
 
-**3. Show them what's open.** Send only this. Don't open the notes on their screen.
+**4. Show them what's open,** only after the notes are saved. Don't open the notes on their screen.
 
-> **Your place is saved.** Still open:
+If there's an inline visual tool, show the card: read `references/card.html`, fill in the brackets, add or remove rows, and change nothing else. Then send only the links to the notes, on one line. If there's no visual tool, or the card fails, send this instead:
+
+> **Your place is saved.** [N] still open:
 > 1. [deadline first, one line each, every open item]
 > 2. ...
 >
-> To carry on, open a new chat and type **Pick up [job]**. Do new work there, not here.
+> To carry on, open a new chat and type **Pick up [job]**. Long chats use up your limit sooner, and a fresh one keeps your jobs from getting mixed up.
 >
 > [Job notes, as a link]
 
-If nothing is open, say so. Show ten at most, then how many more are in the notes. Don't give a link that fills in the message: Claude shows a red security warning on those. In a project, say to open the new chat in that same project. If there are several pages, give the words to type for each.
+If nothing is open, say so. Either way, one line for each item, ten at most, then "and [n] more in your notes." The number still open is the real total, not just the ones shown. Never show what someone is paid or other people's private details: name the question, not the amount. Invoice and quote totals are fine. Don't give a link that fills in the message: Claude shows a red security warning on those. In a project, say to open the new chat in that same project. If there are several pages, say "type one of these" and list the words for each, with how many are open.
 
 If they keep working here anyway, help them. When that work is finished, update the notes and say so in one line.
 
