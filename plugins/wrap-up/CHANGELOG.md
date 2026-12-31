@@ -1,5 +1,8 @@
 # What changed
 
+## 5.0.1
+Took out the link that started your new chat, because Claude shows a red security warning when a link fills in your message. Now you open a new chat and type "Pick up" and the job name.
+
 ## 5.0.0
 Much shorter. "Wrap this up" now shows you everything that's still open, deadlines first, saves one page of notes, and gives you a link to your new chat. We tested the longer version against plain Claude on a made-up chat. Both found the same open items, so we took out what wasn't helping, including the made-up practice.
 
