@@ -63,7 +63,7 @@ Use the inline visual tool if there is one, with this look: a navy to teal heade
 - **Two people share this login,** and only if the saved notes say so: add "Only if this one is yours."
 - **If the wrap-up skill isn't installed:** "Use a new chat for your next job."
 
-Put the chat to do first at the top, and mark it "Start with this one" if there's more than one. Don't repeat the steps in a separate tips list. If any chat needs wrapping up, add one line under the last one: "Best right after your limit resets. Do one at a time."
+Put the chat to do first at the top, and mark it "Start with this one" if there's more than one. Don't repeat the steps in a separate tips list. If any chat needs wrapping up, add these two lines under the last one, the first in normal-size text: "Long chats use up your limit sooner. New topic? Start a new chat." Then: "Wrapping up is best right after your limit resets. Do one at a time."
 
 If there's no visual tool, write the same thing in a few short lines that start with "**Windward Trim**", with a link on "Open this chat."
 
