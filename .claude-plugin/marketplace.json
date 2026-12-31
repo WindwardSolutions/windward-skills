@@ -19,6 +19,11 @@
       "name": "trim",
       "source": "./plugins/trim",
       "description": "A quick look at how you use Claude, with one or two tips to get more out of it. Beta."
+    },
+    {
+      "name": "crew-check",
+      "source": "./plugins/crew-check",
+      "description": "A look at how your Claude skills and scheduled tasks are built: what's built right, and one or two changes worth making. Beta."
     }
   ]
 }
