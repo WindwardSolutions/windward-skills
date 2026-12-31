@@ -1,6 +1,6 @@
 # Windward Crew Check (beta)
 
-You've built things in Claude that get your work done. Crew Check looks at how they're built, tells you what's built right, and points out one or two places where a small change would help. Often the answer is "You're looking good." It works for any kind of business.
+You've built things in Claude that get your work done. Crew Check looks at how they're built, tells you what's built right, and points out one or two places where a small change would help. It also hands back rules you keep having to repeat, so you can say yes to the ones you want kept. Often the answer is "You're looking good." It works for any kind of business.
 
 ## Use it
 

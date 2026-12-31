@@ -1,4 +1,7 @@
 # What changed
 
+## 0.9.0
+Crew Check now looks for rules you keep repeating that Claude isn't holding on to, and shows up to three. If it can't be sure, it asks. It also says how many chats it could really read. You say yes to each one you want kept. Shorter results when you're talking instead of typing.
+
 ## 0.8.0
 First version in the library. Say "Run Crew Check" and it looks at how your skills and scheduled tasks are built, tells you what's built right, and points out one or two changes at most. It offers to help with each one, and asks again before changing anything that touches money or customer records. Beta.
