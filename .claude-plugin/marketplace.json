@@ -6,11 +6,6 @@
   },
   "plugins": [
     {
-      "name": "truckingoffice-fuel",
-      "source": "./plugins/truckingoffice-fuel",
-      "description": "Check a batch of new fuel purchases before it goes into TruckingOffice. Beta."
-    },
-    {
       "name": "wrap-up",
       "source": "./plugins/wrap-up",
       "description": "Save your place in a long chat, see what's still open, and carry on in a new one. Beta."
@@ -25,5 +20,8 @@
       "source": "./plugins/crew-check",
       "description": "A look at how your Claude skills and scheduled tasks are built: what's built right, and one or two changes worth making. Beta."
     }
-  ]
+  ],
+  "renames": {
+    "truckingoffice-fuel": null
+  }
 }
