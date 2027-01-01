@@ -1,5 +1,8 @@
 # What changed
 
+## 0.9.4
+If the same file or job keeps coming back, Trim suggests giving that job its own project, such as Payroll or Quotes. It tells you why, based on what it saw, and can walk you through setting it up.
+
 ## 0.9.3
 Trim now gives each chat on the card a size: Light, Medium or Heavy. It counts more than length. Clicking through websites, big files and hundreds of records count too. The heaviest chat comes first. If your scheduled tasks run more than about 25 times a week, it shows the count. It's a rough guess, not your real usage. If you want real numbers, Trim tells you where to find them.
 

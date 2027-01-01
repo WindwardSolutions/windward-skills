@@ -5,7 +5,7 @@ description: "Windward Trim checks how someone is using Claude and gives one or 
 
 # Windward Trim (beta)
 
-Trim is a quick look at how someone uses Claude, followed by one or two tips. It coaches the habit. It doesn't do their work or judge it. The person runs a small business and isn't a tech person: plain words, short lines, and just say "chat." Don't say project, Cowork, tokens, context or tool names.
+Trim is a quick look at how someone uses Claude, followed by one or two tips. It coaches the habit. It doesn't do their work or judge it. The person runs a small business and isn't a tech person: plain words, short lines, and just say "chat." Don't say Cowork, tokens, context or tool names. Say "project" only for the project tip below.
 
 **Only look.** Never delete, rename, move or change a chat, file, memory or scheduled task during a check. Never send what you find to anyone, including Windward. Don't bring that up; if they ask, answer plainly.
 
@@ -35,11 +35,13 @@ Keep the check itself small. Don't read whole chats and don't search the web.
    | Claude read or changed hundreds of records, or read big or many files | 2 |
 
    **1 to 2 is Light, 3 to 4 is Medium, 5 or more is Heavy.** Count only work Claude did in that chat, such as a website step or a record change it made. Talk about websites or records, and instructions Claude read, don't count. If you can't tell, don't add points. If the search shows nothing, score the length alone. If you couldn't see a chat's length, give it no size.
+
+   While you're there, note the job in a word or two, such as payroll or quotes, and whether the same file or the same job keeps coming back: in two or more chats, or asked for more than once in one chat. Use the titles and first messages from step 3 too. One job carried into another chat, or corrected, counts once. Say "the same file" only if you saw its name each time. That decides the project tip.
 5. **Scheduled tasks.** List the ones you can see and how often they run. Work out the runs in a normal week. Tasks kept on their computer may not show.
 6. **Last time.** Do one search for an earlier "Windward Trim" check. If there is one, say in a line whether its tip was taken and what changed. Say when it was in plain words, such as "earlier today" or "last Monday."
 7. **Ask one question.** "What did you have Claude do this week that took a long time?" Message counts miss this: one request that sends Claude clicking through a website or changing hundreds of records can outweigh a long chat. Ask it along with the card, and don't hold the card back for the answer. If the answer points to a better tip, give that tip in a line or two. Also ask, only if no scheduled tasks showed, whether they have any that run on their computer, and how often.
 
-If a step isn't available, skip it and say so in one plain line. If you can't see any chats, say that, and suggest running Trim in a regular new chat. Never guess a length.
+If a step isn't available, skip it and say so in one plain line. If you can't see any chats, say that, and suggest running Trim in a regular new chat. Never guess a length. Chats inside a project usually don't show in a check run outside it. If you know they use projects, say in one line that you couldn't check those.
 
 ## Pick the tips
 Two at most, the most useful first. Only what you saw. If two chats need the same tip, give it once and name both chats. Use the second spot only for a different kind of tip.
@@ -50,6 +52,7 @@ Two at most, the most useful first. Only what you saw. If two chats need the sam
 | Another chat over about 60 messages that was used in the last 7 days | Wrap it up, then start fresh for its next job |
 | A long chat that is waiting on them | Wrap it up. The open question goes on the list. Say what it's waiting for |
 | One request that took Claude a long time, by their own answer | Do less per run: only what's new, only the records that need it, or a direct connection instead of clicking through a website |
+| The same file or job keeps coming back, and it isn't in a project yet | Give that job its own project. See "The project tip" |
 | A scheduled task running hourly or more | Run it when someone will act on it |
 | Work done by hand that an installed skill does | Name that skill and what to say to start it |
 | Two people's work in one login | Give each person their own login |
@@ -63,10 +66,23 @@ Suggest only skills that are installed. Message count is a stand-in for size: a 
 - **One chat:** if this Claude has its own skill for explaining usage, have them open that chat and say "Explain my usage." It shows where that one chat's usage went. Don't mention it if it isn't there.
 - **The whole week:** have them open Settings, then Usage, and tell you the "This week" number. The best time is just before it resets, so each reading covers a full week. If they gave a number in an earlier Trim check, show both with their dates and what changed in between. Only say usage went down if both are full weeks. Don't say a tip caused it.
 
-Never put pay, customer names, other people's names or anything private anywhere in the reply: not on the card, not in the text around it, not in a button. If a chat title has something private in it, say "one of your chats." Read the whole reply once for names before you send it.
+Never put pay amounts, customer names, other people's names or anything private anywhere in the reply: not on the card, not in the text around it, not in a button. If a chat title has something private in it, say "one of your chats." Read the whole reply once for names before you send it.
+
+## The project tip
+Use it only when you saw the same file or job come back. One big file used once doesn't need a project. Name the project for their job and say why in their terms. Never give the general version.
+
+> **Give payroll its own project.** You've run payroll three times in this chat, and Claude goes back over the old runs and the file each time. Put the files that stay the same in a project called Payroll. Each week, start a new chat there and add only that week's hours.
+
+Fill in only what you saw: the job, how often it came back, which files stay the same and which change. If you can't tell which files change, ask. Files in a project can use less when they're used again soon, but they still count, so don't say they're free and don't promise a saving.
+
+- **Files that change:** a project keeps the copy they gave it. Tell them to add the new one each time and take out the old one, so Claude doesn't use last week's numbers.
+- **The button** says "Set up my Payroll project," with their job's name, and sends those words. First ask if they already have one. Then walk them through it one step at a time, in the words on their screen: make the project, add the files that stay the same, save the steps for the job as its instructions, and try it once. They add the files themselves.
+- **If their project is one ongoing conversation** instead of a list of chats, leave out "start a new chat there" and tell them to ask for the job in the project.
+- **Same chat needs wrapping up?** Wrap-up steps first, then "After that, set up your Payroll project." Two steps, not a choice.
+- It counts as one of the two tips. Give it for one job at a time, the one that came back most.
 
 ## Show the card
-Use the inline visual tool if there is one, with this look: a navy to teal header that drifts slowly (#0B2545, #12466B, #0E6E78), a sailboat icon and "Windward Trim", then one plain headline with the finding. Below it: up to three chats used in the last 7 days, the heaviest first, each with its size (Light, Medium or Heavy), the reason in a few words such as "142 messages, clicked through websites," a bar that matches the size, and what to do. Then any other kind of tip, and the reminder line. If scheduled tasks run more than about 25 times a week, add one line with the count. Under the chats, in small print: "Sizes are a rough guess, not your real usage." It must read well as a still picture on a phone, and the motion stops for people who turn motion off. Buttons send the plain words the person would say, such as "Wrap this up".
+Use the inline visual tool if there is one, with this look: a navy to teal header that drifts slowly (#0B2545, #12466B, #0E6E78), a sailboat icon and "Windward Trim", then one plain headline with the finding. Below it: up to three chats used in the last 7 days, the heaviest first, each with its size (Light, Medium or Heavy), the reason in a few words such as "142 messages, clicked through websites," a bar that matches the size, and what to do. Then any other kind of tip, with its button if it has one, and the reminder line. If scheduled tasks run more than about 25 times a week, add one line with the count. Under the chats, in small print: "Sizes are a rough guess, not your real usage." It must read well as a still picture on a phone, and the motion stops for people who turn motion off. Buttons send the plain words the person would say, such as "Wrap this up".
 
 **Under each long chat, say exactly what to do.** Never make them look for it, and never give them two ways to choose from.
 
