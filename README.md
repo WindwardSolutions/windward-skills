@@ -11,19 +11,18 @@ Ready-made Claude skills from Windward. Add the library once, install what you n
 
 ## Moving from a zip we sent you
 
-Finish any fuel batch you're in the middle of first. Then:
-
 1. Add the library and install the same skill, using the steps above.
 2. Remove the old copy. Look under **Plugins** (or **Customize**, then **Skills** and **Plugins**) for the one you uploaded. If you see it in both places, or aren't sure which is which, ask us before removing anything.
-3. Start a new chat and say "What's still open?" in a long chat, or "run the fuel practice" in a new one.
+3. Say "What's still open?" in a long chat.
 
 Your chats, files and wrap-up files stay where they are.
+
+The fuel check is retired. If you're in the middle of a fuel batch, ask us before removing it.
 
 ## What's here
 
 | Skill | What it does |
 | :- | :- |
-| [TruckingOffice Fuel Update](plugins/truckingoffice-fuel) (beta) | Checks new fuel before it goes into TruckingOffice |
 | [Wrap Up and Organize](plugins/wrap-up) (beta) | Shows what's still open in a long chat and saves your place |
 | [Windward Trim](plugins/trim) (beta) | Looks at how you use Claude and gives you one or two tips |
 | [Windward Crew Check](plugins/crew-check) (beta) | Looks at how your skills and scheduled tasks are built and what is worth changing |

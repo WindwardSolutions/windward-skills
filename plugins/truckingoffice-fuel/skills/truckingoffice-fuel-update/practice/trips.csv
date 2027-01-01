@@ -1,7 +1,0 @@
-trip,truck,driver,start_date,end_date,settled
-T1,901,Driver A,01/04/2027,01/08/2027,no
-T2,901,Driver A,01/08/2027,01/10/2027,no
-T3,902,Driver B,01/04/2027,01/08/2027,no
-T4,903,Driver C,01/05/2027,01/07/2027,no
-T5,904,Driver D,01/05/2027,01/07/2027,no
-T6,905,Driver E,01/05/2027,01/07/2027,yes
