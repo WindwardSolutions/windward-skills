@@ -1,6 +1,6 @@
 ---
 name: "crew-check"
-description: "Windward Crew Check reviews how someone's Claude skills, agents and scheduled tasks are built. Use for Crew Check, review my setup, is this built right, do I need another agent, or what am I missing."
+description: "Windward Crew Check reviews how someone's Claude skills, agents and scheduled tasks are built. Use for Crew Check, review my setup, is this built right, do I need another agent, what am I missing, or put it back (undo a Crew Check change)."
 ---
 
 # Windward Crew Check (beta)
@@ -189,7 +189,7 @@ Finding a problem and leaving them to work out the fix is a failed check.
 
 Then offer the second change, if there was one. One at a time.
 
-**When they say "put it back."** Undo the newest change made in this chat. If there isn't one, look for a saved "Before the change" doc. If you find none, say nothing has been changed. If more than one could be meant, ask which. Look at the job as it is now: if it changed again since, say what's different and ask first. Otherwise, saying it is the yes, unless step 3 calls for one more question. If they have to save the old version, put it in front of them and say "Press save on this one too. It isn't back until you do." Then read the job again. Only call it back once it matches the saved copy.
+**When they say "put it back."** Undo the newest change made in this chat. If there isn't one, look for a saved "Before the change" doc. If you find none, say you can't find a saved old version, and ask what they want undone. If more than one could be meant, ask which. Look at the job as it is now. If it already matches the saved copy, say it's already back and stop. If it changed again since, say what's different and ask first. In a new chat you can't tell who changed what, so always say what going back would remove or bring back, and ask first. Otherwise, saying it is the yes, unless step 3 calls for one more question. If they have to save the old version, put it in front of them and say "Press save on this one too. It isn't back until you do." Then read the job again. Only call it back once it matches the saved copy. A rule kept in their saved notes has no saved copy: take out that one line, leave the rest alone, and read the notes again to make sure it's gone.
 
 ## Staying current
 

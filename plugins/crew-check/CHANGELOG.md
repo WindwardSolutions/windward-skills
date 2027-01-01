@@ -1,5 +1,8 @@
 # What changed
 
+## 0.9.2
+"Put it back" is safer. In a new chat, Claude shows you what going back would change and asks first, so newer edits don't get wiped out. If it's already back, Claude says so. If Claude can't find an old version, it says that and asks what you want undone. It can also take out a rule kept in your saved notes.
+
 ## 0.9.1
 "Put it back" is clearer. If you have to press save to undo a change, Claude now tells you up front, and it checks that the old version is really back before it says so.
 
