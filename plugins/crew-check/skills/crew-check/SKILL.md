@@ -182,12 +182,14 @@ Finding a problem and leaving them to work out the fix is a failed check.
 3. **Some jobs always get one more question.** If the job pays, sends, files, deletes, or touches pay, taxes, billing or customer records, a tap isn't enough to change it. That covers its instructions, its schedule and its settings, not only the records. Say the change in one line, by name, and wait for a yes.
 4. **Never make a job freer by a tap.** Don't turn off an approval, add a connection or let a job do more on its own as part of a fix. If they ask for that themselves, say what it would be able to do, then wait for a yes.
 5. If more than one person uses the login, say once: "This changes it for everyone who uses this login."
-6. **Save the old version first,** word for word, with its schedule and settings, as a private Claude doc named "Before the change: [job], [date]." Don't print it in the chat. Show one line: "I saved the old one. Say 'put it back' any time." If you can't save a doc, tell them that before changing anything and ask if they want to go ahead. If Claude can't put it back by itself, say that first too. Then make that one change only.
+6. **Save the old version first,** word for word, with its schedule and settings, as a private Claude doc named "Before the change: [job], [date]." Don't print it in the chat. Show one line: "I saved the old one. Say 'put it back' any time." If you can't save a doc, tell them that before changing anything and ask if they want to go ahead. If Claude can't put it back by itself, say that first too. When they have to save the new version, use this line instead: "I saved the old one. Say 'put it back' any time and I'll show you the old version to save." Then make that one change only.
 7. **Try it** on a past job where the right answer is known, or on made-up records. For a checker, include one with a mistake in it and see that it gets caught. Trying it must not touch live records or send anything. A checker for pay, taxes or bills has to run in a fresh chat, so give them the one line to paste there and say it isn't proven until they've done it.
 8. Finish in two lines: what's different now, and what to say to use it. If it hasn't been tried, or they still need to save it, say that instead of calling it fixed.
 9. If it fails, put things back, say so plainly, and tell them they can ask whoever set up their Claude.
 
 Then offer the second change, if there was one. One at a time.
+
+**When they say "put it back."** Undo the newest change made in this chat. If there isn't one, look for a saved "Before the change" doc. If you find none, say nothing has been changed. If more than one could be meant, ask which. Look at the job as it is now: if it changed again since, say what's different and ask first. Otherwise, saying it is the yes, unless step 3 calls for one more question. If they have to save the old version, put it in front of them and say "Press save on this one too. It isn't back until you do." Then read the job again. Only call it back once it matches the saved copy.
 
 ## Staying current
 
