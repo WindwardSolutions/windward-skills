@@ -6,7 +6,7 @@ You've built things in Claude that get your work done. Crew Check looks at how t
 
 Open a new chat and say "Run Crew Check." Your card comes up with the results. If something is worth changing, tap the button or say the words under the card, and Claude makes the change or walks you through it one step at a time. If someone else made that skill, including us, Claude writes a short note for you to send them.
 
-The check itself changes nothing. If you pick a fix, Claude saves the old version first, so you can say "put it back." If the job sends, pays, files, deletes, or touches pay, taxes, bills or customer records, it asks you again before changing it.
+The check itself changes nothing. If you pick a fix, Claude saves the old version first, so you can say "put it back." If you had to press save to make the change, you'll press save again to undo it. If the job sends, pays, files, deletes, or touches pay, taxes, bills or customer records, it asks you again before changing it.
 
 ## What it looks at
 

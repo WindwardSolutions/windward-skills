@@ -1,5 +1,8 @@
 # What changed
 
+## 0.9.1
+"Put it back" is clearer. If you have to press save to undo a change, Claude now tells you up front, and it checks that the old version is really back before it says so.
+
 ## 0.9.0
 Crew Check now looks for rules you keep repeating that Claude isn't holding on to, and shows up to three. If it can't be sure, it asks. It also says how many chats it could really read. You say yes to each one you want kept. Shorter results when you're talking instead of typing.
 
