@@ -10,8 +10,8 @@ Want it every week? Choose yes on the card and pick a time. The reminder shows u
 
 ## What it looks at
 
-Your recent chats (titles, how long they are, the first and last messages, and short pieces of what's in them), your saved notes, your scheduled tasks and your installed skills. Saying "Run Trim check" is your OK to look. It doesn't change any of your work.
+Your recent chats (titles, how long they are, the first and last messages, and short pieces of what's in them, including signs of heavy work), your saved notes, your scheduled tasks and your installed skills. Saying "Run Trim check" is your OK to look. It doesn't change any of your work.
 
 If you share a login, it sees the other person's chats too, and they can see your check.
 
-We haven't measured how much it saves.
+Sizes on the card are a rough guess from what Trim can see. Your real usage is in Claude under Settings, then Usage. We haven't measured how much Trim saves.
