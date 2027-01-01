@@ -1,5 +1,8 @@
 # What changed
 
+## 0.9.3
+Trim now gives each chat on the card a size: Light, Medium or Heavy. It counts more than length. Clicking through websites, big files and hundreds of records count too. The heaviest chat comes first. If your scheduled tasks run more than about 25 times a week, it shows the count. It's a rough guess, not your real usage. If you want real numbers, Trim tells you where to find them.
+
 ## 0.9.2
 The card now says why it matters: long chats use up your limit sooner, so start a new chat for a new topic.
 
