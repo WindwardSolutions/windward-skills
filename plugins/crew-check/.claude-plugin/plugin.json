@@ -1,7 +1,7 @@
 {
   "name": "crew-check",
   "displayName": "Windward Crew Check",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "A look at how your Claude skills and scheduled tasks are built: what's built right, and one or two changes worth making. Beta.",
   "author": { "name": "Windward" }
 }
